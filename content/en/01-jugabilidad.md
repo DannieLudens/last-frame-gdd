@@ -23,7 +23,8 @@ Ink is scarce: it carries over from one set to the next and is refilled with ink
 
 - **Winning a set:** pick up the set's tape and reach the exit door. The door only opens with the tape of the current set.
 - **Winning the game:** clear the 5 sets and defeat The Replacement in the set of potential ideas to go back on the air.
-- **Defeat:** losing all 3 hearts. Ollie is erased, everything goes dark and the game over screen appears; from there the player goes back to the main menu. Running out of time is also a defeat: each set has a time limit (proposal: 5 minutes) before the door is sealed and everything falls into oblivion.
+- **End of the fight:** after beating The Replacement, Ollie picks up the last tape (the only one in set 5) and leaves through the vault door into the final cutscene.
+- **Defeat:** losing all 3 hearts. Ollie is erased, everything goes dark and the game over screen appears; from there the player goes back to the main menu. She also loses if time runs out: sets 2, 3 and 4 give her 3 minutes before the door is sealed and everything falls into oblivion. Set 1 and set 5 have no limit. Times will be tuned after testing.
 - **Results:** after winning, a short cutscene plays first: with all her memories recovered, Ollie is the most complete cartoon in the studio and they put her on the air live. Then the game shows the time, how many times she was detected and the tapes recovered (x/5), with a grade of S, A, B, C, D or E: the fewer detections, the better the grade. This invites players to replay with a different set order.
 
 ## Core loop
@@ -58,7 +59,7 @@ Numbers are starting values and will be tuned during testing.
 
 #### Details
 
-Ollie walks silently with WASD, runs with Shift (fast but noisy) and toggles crouch with Ctrl (slow, quiet and with a smaller detection range). Pencil shavings on the floor make noise when stepped on. Each noise has a radius, and enemies inside it go to investigate where it came from.
+Ollie walks silently with WASD, runs with Shift (fast but noisy) and crouches with Ctrl, in toggle or hold mode depending on the settings (slow, quiet and with a smaller detection range). Pencil shavings on the floor make noise when stepped on. Each noise has a radius, and enemies inside it go to investigate where it came from.
 
 #### Implementation
 
@@ -88,19 +89,19 @@ PlayerHealth (3 hearts) publishes OnHeartsChanged. InkTrail drops a trail point 
 
 #### Details
 
-Cartoons laser-printed on paper, always smiling (a fake smile). They patrol, investigate noises, follow ink trails and chase Ollie to hit her with their eraser. They do not use firearms. Since they are made of paper, ink stains and dissolves them. There are at least 3 enemies per set; the final number will be tuned during testing.
+Cartoons laser-printed on paper, always smiling (a fake smile). They patrol, investigate noises, follow ink trails and chase Ollie to hit her with their eraser. They do not use firearms. Since they are made of paper, one ink drop dissolves them. There are at least 3 enemies per set; the final number will be tuned during testing.
 
 #### Implementation
 
-EnemyAI with a NavMeshAgent and a state machine: Patrol, Investigate, Chase and Stunned (stained). Perception with Senses 3 (sight, hearing, smell). They take 2 ink hits.
+EnemyAI with a NavMeshAgent and a state machine: Patrol, Investigate, Chase and Stunned (stained). Perception with Senses 3 (sight, hearing, smell). One ink drop or one correction fluid hit takes them out.
 
 ### Weapons: ink pen and correction fluid
 
 #### Details
 
-Ollie carries two weapons and swaps between them with Q. With the pen equipped, left click throws an ink drop in an arc toward the mouse: the first hit stains the enemy and slows it down, the second one dissolves it. Ammo is limited, carries over from one set to the next and is refilled with inkwells. Shooting makes noise: the enemy looks at what was hit and then investigates where the shot came from. A drop on a camera blinds it for 2 to 3 seconds.
+Ollie carries two weapons and swaps between them with Q. With the pen equipped, left click throws an ink drop in an arc toward the mouse: one hit dissolves the enemy. Ammo is limited, carries over from one set to the next and is refilled with inkwells. Shooting makes noise: the enemy looks at what was hit and then investigates where the shot came from. A drop on a camera blinds it for 2 to 3 seconds.
 
-With the correction fluid equipped, left click is a melee hit. From behind and unseen, it takes out the enemy in one silent hit. If the enemy has already seen her, it takes two hits and the enemy can strike back. There is a cooldown between hits so the attack can't be spammed.
+With the correction fluid equipped, left click is a melee hit. It takes out the enemy in one hit. From behind and unseen, it is silent; if the enemy has already seen her, the hit makes noise. There is a cooldown between hits so the attack can't be spammed.
 
 #### Implementation
 

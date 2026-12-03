@@ -12,7 +12,7 @@
 
 ### Prologue: the last frame
 
-- When the player presses Play, an old tape shows the last frame in which Ollie was on the air. The image freezes: it is her last frame, and that frame leads into level 0.
+- When the player presses Play, an old tape shows the last frame in which Ollie was on the air. The image freezes: that is her last frame, the last picture before she was forgotten.
 - She wakes up in a set with the lights off and understands that if nobody remembers her, she will be erased.
 
 ### Set 1: the dark set (tutorial)

@@ -28,4 +28,4 @@ La cinta, los tinteros y los corazones flotan y brillan con trazo de lápiz; la 
 
 ## HUD
 
-Un contenedor oscuro reúne los corazones (3), el ojo de sigilo, el contador de cintas (x/5), el tintero (se vacía o se llena, sin números) y el arma equipada con su tecla Q. Falta ubicar el tiempo restante del set. En el set 5 aparece la barra de vida de El Reemplazo. Diseño: Laura.
+Un contenedor oscuro reúne los corazones (3), el ojo de sigilo, el contador de cintas (x/5), el tintero (se vacía o se llena, sin números) y el arma equipada con su tecla Q. En los sets 2, 3 y 4, un reloj digital arriba al centro muestra el tiempo restante (mm:ss); en el último minuto se pone rojo y titila. En el set 5 aparece la barra de vida de El Reemplazo. Diseño: Laura.

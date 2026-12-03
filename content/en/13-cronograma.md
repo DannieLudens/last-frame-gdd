@@ -20,7 +20,7 @@ Task details are on the team's Trello board: Final project on Trello (private; t
 
 - Layout and building of the 5 rooms (Oscar and Laura).
 - Senses 3, cameras, alarm, noise and darkness (Sebas).
-- Combat, hearts, ink trail, game over and time limit, enemies and scene manager with random order (Daniel).
+- Combat, hearts, ink trail, game over, per-set time limit, enemies and scene manager with random order (Daniel).
 - HUD and menus (Laura); first pass of music and sound effects (Nerlyn).
 - Alpha published on itch.io and usability tests with users; audience, monetization and analytics in the GDD; preliminary presentations.
 

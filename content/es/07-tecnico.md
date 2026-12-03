@@ -34,7 +34,7 @@ HUD mínimo:
 - tintero con la tinta disponible: un frasco que se vacía y se llena, sin números;
 - cintas recuperadas (x/5);
 - ojo de sigilo (qué tan visible está);
-- tiempo restante del set;
+- tiempo restante del set (solo en los sets 2, 3 y 4; rojo y titilando en el último minuto);
 - arma equipada (pluma o corrector).
 
 #### Inventario
@@ -45,7 +45,7 @@ HUD mínimo:
 
 - Ollie tiene 3 corazones como máximo.
 - Cada golpe de un enemigo le quita un corazón y la hace sangrar tinta durante unos 6 segundos. Con 0 corazones es borrada y es game over: se vuelve al menú principal.
-- El ataque cuerpo a cuerpo (corrector) elimina en silencio a un enemigo que no la ha visto; si ya la vio, necesita dos golpes.
+- El ataque cuerpo a cuerpo (corrector) elimina al enemigo de un golpe; si lo ataca por la espalda sin ser vista, en silencio.
 - El ataque a distancia (pluma) consume tinta, que es muy limitada. La munición no se reinicia: se conserva de un set a otro.
 
 #### Recogibles
@@ -58,7 +58,7 @@ Tres tipos de objeto recogible repartidos por las salas:
 
 ### Menú de opciones
 
-Volumen de música, volumen de efectos, pantalla completa o ventana, y vista de controles. Propuesta: idioma (español o inglés).
+Volumen de música, volumen de efectos, pantalla completa o ventana, vista de controles y modo de agacharse (alternar o mantener). Propuesta: idioma (español o inglés).
 
 ### Créditos
 
@@ -83,7 +83,7 @@ Unity 6. Es el motor del bootcamp y el que el equipo conoce; tiene NavMesh para 
 
 - Aumenta la velocidad y produce ruido que los enemigos cercanos pueden oír. Al soltarla, vuelve a caminar.
 
-**Agacharse:** Control (mantener)
+**Agacharse:** Ctrl (alternar o mantener, según la configuración)
 
 - Reduce la velocidad, el ruido y el rango en que los enemigos la detectan.
 

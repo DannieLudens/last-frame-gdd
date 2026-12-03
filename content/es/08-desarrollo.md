@@ -7,7 +7,7 @@ Clases principales, de las bases a las derivadas. Los valores son iniciales y se
 ### GameManager (patrón de diseño singleton)
 
 - **Estados:** MainMenu, Playing, Paused, Memory, GameOver y Victory.
-- **Propiedades:** currentState, currentSet, setOrder (sets 2 a 4 barajados), tapesFound (0 a 5), ink, setTimeLeft.
+- **Propiedades:** currentState, currentSet, setOrder (sets 2 a 4 barajados), tapesFound (0 a 5), ink, setTimeLeft (lo lleva SetTimer, con los límites de SetTimerSettings: 3 minutos en los sets 2 a 4).
 - **Métodos:** ChangeState(), StartRun(), LoadNextSet(), GameOver(), ShowResults(), TogglePause().
 - **Eventos:** OnStateChanged, OnTapeFound, OnInkChanged, OnHeartsChanged, OnAlarm. La UI y el audio escuchan estos eventos en lugar de buscar al GameManager.
 
@@ -15,8 +15,8 @@ Clases principales, de las bases a las derivadas. Los valores son iniciales y se
 
 - **Base:** health, moveSpeed; TakeDamage(), Die().
 - **PlayerController:** hearts 3, walkSpeed 3, runSpeed 6, crouchSpeed 1.5, isBleeding, currentWeapon. Scripts: PlayerMovement, PlayerHealth, InkTrail, WeaponSwitcher, InkPen, CorrectorMelee.
-- **EnemyAI:** health 2, patrolSpeed 2, chaseSpeed 4.5. Estados: Patrol, Investigate, Chase, Stunned. Percepción con Senses 3 (visión, oído, olfato para el rastro).
-- **BossReplacement (El Reemplazo):** deriva de EnemyAI, con más vida y fases propias (Sprint 2).
+- **EnemyAI:** health 1, patrolSpeed 2, chaseSpeed 3.5. Estados: Patrol, Investigate, Chase, Stunned. Percepción con Senses 3 (visión, oído, olfato para el rastro).
+- **BossReplacement (El Reemplazo):** deriva de EnemyAI, con 4 de vida y 4 fases; solo recibe daño mientras un proyector (BossProjector) lo hipnotiza. BossDefeatShutdown calma el set al vencerlo.
 
 ### Collectible (base)
 
@@ -27,7 +27,7 @@ Clases principales, de las bases a las derivadas. Los valores son iniciales y se
 
 ### Projectile (base)
 
-- **InkProjectile:** arco balístico, damage 1, noiseRadius 5 m; al impactar aplica daño y emite ruido.
+- **InkProjectile:** arco balístico, elimina de un impacto, noiseRadius 5 m; al impactar aplica daño y emite ruido.
 
 ### Sistemas y ambiente
 

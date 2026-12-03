@@ -78,7 +78,7 @@ PC with keyboard and mouse, playing in the browser (WebGL) on itch.io. Estimated
 - Sound designer.
 - Sound and documentation: Miro, sounds and music.
 
-#### Laura
+#### Laura Muñoz Perez
 
 - UI/UX.
 - HUD and menus, design system and building scenes with Oscar.

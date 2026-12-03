@@ -23,7 +23,8 @@ La tinta es escasa: se conserva de un set a otro y se recarga con tinteros. Elim
 
 - **Ganar un set:** recoger la cinta del set y llegar a la puerta de salida. La puerta solo se abre con la cinta del set actual.
 - **Ganar el juego:** superar los 5 sets y vencer a El Reemplazo en el set de ideas potenciales para volver al aire.
-- **Derrota:** perder los 3 corazones. Ollie es borrada, todo se vuelve oscuridad y aparece la pantalla de game over; de ahí se vuelve al menú principal. También es derrota si se acaba el tiempo: cada set tiene un límite (propuesta: 5 minutos) antes de que la puerta quede sellada y todo caiga en el olvido.
+- **Final de la pelea:** al vencer a El Reemplazo, Ollie recoge la última cinta (la única del set 5) y sale por la puerta de la bóveda hacia la cinemática final.
+- **Derrota:** perder los 3 corazones. Ollie es borrada, todo se vuelve oscuridad y aparece la pantalla de game over; de ahí se vuelve al menú principal. También pierde si se acaba el tiempo: en los sets 2, 3 y 4 hay 3 minutos antes de que la puerta quede sellada y todo caiga en el olvido. El set 1 y el set 5 no tienen límite. Los tiempos se ajustan después de las pruebas.
 - **Resultados:** al vencer, primero se ve una cinemática corta: con todas sus memorias recuperadas, Ollie es la caricatura más completa del estudio y la sacan al aire en vivo. Después se muestran el tiempo, las veces que la detectaron y las cintas recuperadas (x/5), con una calificación de S, A, B, C, D o E: entre menos veces la detecten, mejor nota. Esto invita a rejugar con otro orden de sets.
 
 ## Ciclo principal (core loop)
@@ -58,7 +59,7 @@ Los valores numéricos son iniciales y se ajustan en las pruebas.
 
 #### Detalles
 
-Ollie camina con WASD sin hacer ruido, corre con Shift (rápido pero ruidoso) y se agacha con Ctrl toggle (lento, silencioso y con menos rango de detección). Las virutas de lápiz del suelo hacen ruido al pisarlas. Cada ruido tiene un radio y los enemigos que estén dentro van a investigar el punto de origen.
+Ollie camina con WASD sin hacer ruido, corre con Shift (rápido pero ruidoso) y se agacha con Ctrl, en modo alternar o mantener según la configuración (lento, silencioso y con menos rango de detección). Las virutas de lápiz del suelo hacen ruido al pisarlas. Cada ruido tiene un radio y los enemigos que estén dentro van a investigar el punto de origen.
 
 #### Implementación
 
@@ -88,19 +89,19 @@ PlayerHealth (3 corazones) publica OnHeartsChanged. InkTrail deja un punto de ra
 
 #### Detalles
 
-Caricaturas impresas a laser en papel, siempre sonrientes (sonrisa falsa). Patrullan, investigan ruidos, siguen rastros de tinta y persiguen a Ollie para golpearla con su borrador. No usan armas de fuego. Como son de papel, la tinta los mancha y los disuelve. Hay mínimo 3 enemigos por set; el número final se ajusta en las pruebas.
+Caricaturas impresas a laser en papel, siempre sonrientes (sonrisa falsa). Patrullan, investigan ruidos, siguen rastros de tinta y persiguen a Ollie para golpearla con su borrador. No usan armas de fuego. Como son de papel, una gota de tinta los disuelve. Hay mínimo 3 enemigos por set; el número final se ajusta en las pruebas.
 
 #### Implementación
 
-EnemyAI con NavMeshAgent y una máquina de estados: Patrol, Investigate, Chase y Stunned (manchado). Percepción con Senses 3 (visión, oído, olfato). Aguantan 2 impactos de tinta.
+EnemyAI con NavMeshAgent y una máquina de estados: Patrol, Investigate, Chase y Stunned (manchado). Percepción con Senses 3 (visión, oído, olfato). Una gota de tinta o un golpe de corrector los elimina.
 
 ### Armas: pluma de tinta y corrector
 
 #### Detalles
 
-Ollie lleva dos armas y cambia entre ellas con Q. Con la pluma equipada, clic izquierdo lanza una gota de tinta en arco hacia donde apunta el mouse: el primer impacto mancha al enemigo y lo frena, el segundo lo disuelve. La munición es limitada, se conserva de un set a otro y se recarga con tinteros. El disparo hace ruido: el enemigo mira qué fue golpeado y luego investiga de dónde vino. Una gota en una cámara la ciega de 2 a 3 segundos.
+Ollie lleva dos armas y cambia entre ellas con Q. Con la pluma equipada, clic izquierdo lanza una gota de tinta en arco hacia donde apunta el mouse: un impacto disuelve al enemigo. La munición es limitada, se conserva de un set a otro y se recarga con tinteros. El disparo hace ruido: el enemigo mira qué fue golpeado y luego investiga de dónde vino. Una gota en una cámara la ciega de 2 a 3 segundos.
 
-Con el corrector equipado, clic izquierdo da un golpe cuerpo a cuerpo. Por la espalda y sin ser vista, elimina al enemigo de un golpe y en silencio. Si el enemigo ya la vio, necesita dos golpes y el enemigo puede responder. Hay un tiempo de espera entre golpes para que no se abuse del ataque.
+Con el corrector equipado, clic izquierdo da un golpe cuerpo a cuerpo. Elimina al enemigo de un golpe. Por la espalda y sin ser vista, lo hace en silencio; si el enemigo ya la vio, el golpe hace ruido. Hay un tiempo de espera entre golpes para que no se abuse del ataque.
 
 #### Implementación
 

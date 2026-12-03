@@ -7,7 +7,7 @@ Main classes, from base to derived. Values are starting points that will be tune
 ### GameManager (singleton design pattern)
 
 - **States:** MainMenu, Playing, Paused, Memory, GameOver and Victory.
-- **Properties:** currentState, currentSet, setOrder (sets 2 to 4 shuffled), tapesFound (0 to 5), ink, setTimeLeft.
+- **Properties:** currentState, currentSet, setOrder (sets 2 to 4 shuffled), tapesFound (0 to 5), ink, setTimeLeft (tracked by SetTimer, with the limits in SetTimerSettings: 3 minutes in sets 2 to 4).
 - **Methods:** ChangeState(), StartRun(), LoadNextSet(), GameOver(), ShowResults(), TogglePause().
 - **Events:** OnStateChanged, OnTapeFound, OnInkChanged, OnHeartsChanged, OnAlarm. The UI and audio listen to these events instead of looking for the GameManager.
 
@@ -15,8 +15,8 @@ Main classes, from base to derived. Values are starting points that will be tune
 
 - **Base:** health, moveSpeed; TakeDamage(), Die().
 - **PlayerController:** hearts 3, walkSpeed 3, runSpeed 6, crouchSpeed 1.5, isBleeding, currentWeapon. Scripts: PlayerMovement, PlayerHealth, InkTrail, WeaponSwitcher, InkPen, CorrectorMelee.
-- **EnemyAI:** health 2, patrolSpeed 2, chaseSpeed 4.5. States: Patrol, Investigate, Chase, Stunned. Perception with Senses 3 (sight, hearing, smell for the trail).
-- **BossReplacement (The Replacement):** derived from EnemyAI, with more health and its own phases (Sprint 2).
+- **EnemyAI:** health 1, patrolSpeed 2, chaseSpeed 3.5. States: Patrol, Investigate, Chase, Stunned. Perception with Senses 3 (sight, hearing, smell for the trail).
+- **BossReplacement (The Replacement):** derived from EnemyAI, with 4 health and 4 phases; it only takes damage while a projector (BossProjector) hypnotizes it. BossDefeatShutdown calms the set down when it is defeated.
 
 ### Collectible (base)
 
@@ -27,7 +27,7 @@ Main classes, from base to derived. Values are starting points that will be tune
 
 ### Projectile (base)
 
-- **InkProjectile:** ballistic arc, damage 1, noiseRadius 5 m; deals damage and emits noise on impact.
+- **InkProjectile:** ballistic arc, takes out an enemy in one hit, noiseRadius 5 m; deals damage and emits noise on impact.
 
 ### Systems and environment
 

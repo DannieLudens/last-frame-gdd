@@ -30,7 +30,7 @@ assets/img/personajes/protagonista-opciones-color.png | Las seis combinaciones d
 - **Concepto:** personajes genéricos como los que hoy se ven en anuncios hechos con IA. La referencia actual los muestra con ropa de oficina y de empresarios (progreso y productividad), pero el diseño final está por definir.
 - **Personalidad:** sonrisa permanente, eficientes, sin emoción.
 - **Aspecto:** líneas perfectas, simetría, colores brillantes y saturados, como impresos en papel. Todo lo contrario al trazo de Ollie.
-- **Comportamiento:** patrullan, investigan ruidos, siguen el rastro de tinta y persiguen con su borrador. Aguantan 2 impactos de tinta; por la espalda, el corrector los borra de un golpe.
+- **Comportamiento:** patrullan, investigan ruidos, siguen el rastro de tinta y persiguen con su borrador. Una gota de tinta o un golpe de corrector los elimina; por la espalda y sin ser vista, el corrector lo hace en silencio.
 - **Animaciones:** patrullar, investigar, perseguir, golpear con borrador, mancharse, disolverse.
 
 ```galeria
@@ -44,7 +44,11 @@ assets/img/personajes/enemigos-referencia.png | Referencia actual de los enemigo
 - **Rol:** jefe del set 5.
 - **Concepto:** una copia de Ollie perfeccionada con IA, pero sin alma, hecha para sustituirla del todo. Oscar hace el boceto.
 - **Aspecto:** el mismo diseño de ella, pero perfecto, vectorial y brillante, sin trazo a mano.
-- **Comportamiento:** fases y ataques por diseñar en el Sprint 2.
+- **Comportamiento:** patrulla, oye, huele y persigue como las caricaturas de IA, pero mientras está despierto la tinta y el corrector no le hacen daño.
+- **Proyectores:** en el set 5 hay 4 proyectores de cine. Ollie pulsa E en uno para proyectar uno de sus recuerdos; El Reemplazo camina hasta la pantalla y queda hipnotizado 4 segundos. Solo entonces la tinta o el corrector le quitan 1 de vida, y el golpe lo despierta. Cada proyector se usa una vez.
+- **Vida y fases:** 4 de vida, una por proyector. Ensayo (4): persigue a 3,5 m/s y golpea cada 1,2 s. Copia (3): 3,9 m/s, golpea cada 1,05 s y llama a 1 guardia. Doble (2): 4,3 m/s, cada 0,9 s y llama a 2 guardias. Corte final (1): 4,7 m/s, cada 0,8 s y llama a 3 guardias. Ollie corriendo va a 6 m/s. Los valores se ajustan en las pruebas.
+- **Barra de vida:** arriba de la pantalla, con su nombre y la fase actual.
+- **Al vencerlo:** se disuelve y suelta la última cinta; las caricaturas que quedan se disuelven y las cámaras se apagan.
 
 ```galeria
 assets/img/personajes/reemplazo-referencia-ia.png | El Reemplazo: Ollie "perfeccionada" por IA

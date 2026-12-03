@@ -78,7 +78,7 @@ PC con teclado y mouse, jugando en el navegador (WebGL) desde itch.io. Requisito
 - Sound designer.
 - Sonido y documentación: Miro, sonidos y música.
 
-#### Laura
+#### Laura Muñoz Perez
 
 - UI/UX.
 - HUD y menús, sistema de diseño y montaje de escenas junto a Oscar.

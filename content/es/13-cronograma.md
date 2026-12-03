@@ -20,7 +20,7 @@ El detalle de tareas está en el tablero de Trello del equipo: Proyecto final en
 
 - Diagramación y montaje de las 5 salas (Oscar y Laura).
 - Senses 3, cámaras, alarma, ruido y oscuridad (Sebas).
-- Combate, corazones, rastro de tinta, game over y tiempo límite, enemigos y gestor de escenas con orden aleatorio (Daniel).
+- Combate, corazones, rastro de tinta, game over, tiempo límite por set, enemigos y gestor de escenas con orden aleatorio (Daniel).
 - HUD y menús (Laura); primera pasada de música y efectos (Nerlyn).
 - Alpha publicada en itch.io y pruebas de usabilidad con usuarios; audiencia, monetización y analíticas en el GDD; presentaciones preliminares.
 

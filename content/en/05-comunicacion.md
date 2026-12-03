@@ -28,4 +28,4 @@ The tape, the inkwells and the hearts float and glow with pencil lines; the tape
 
 ## HUD
 
-A dark container holds the hearts (3), the stealth eye, the tape counter (x/5), the inkwell (it empties or fills up, with no numbers) and the equipped weapon with its Q key. The set's remaining time still needs a spot. In set 5, The Replacement's health bar appears. Design: Laura.
+A dark container holds the hearts (3), the stealth eye, the tape counter (x/5), the inkwell (it empties or fills up, with no numbers) and the equipped weapon with its Q key. In sets 2, 3 and 4, a digital clock at the top center shows the time left (mm:ss); in the last minute it turns red and blinks. In set 5, The Replacement's health bar appears. Design: Laura.

@@ -34,7 +34,7 @@ Minimal HUD:
 - inkwell with the available ink: a jar that empties and fills, with no numbers;
 - tapes recovered (x/5);
 - stealth eye (how visible she is);
-- time left in the set;
+- time left in the set (only in sets 2, 3 and 4; red and blinking in the last minute);
 - equipped weapon (pen or correction fluid).
 
 #### Inventory
@@ -45,7 +45,7 @@ Minimal HUD:
 
 - Ollie has up to 3 hearts.
 - Each enemy hit takes a heart and makes her bleed ink for about 6 seconds. With 0 hearts she is erased and it is game over: back to the main menu.
-- The melee attack (correction fluid) silently takes out an enemy that hasn't seen her; if it has, it takes two hits.
+- The melee attack (correction fluid) takes out the enemy in one hit; from behind and unseen, silently.
 - The ranged attack (pen) uses ink, which is very limited. Ammo doesn't reset: it carries over from one set to the next.
 
 #### Pickups
@@ -58,7 +58,7 @@ Three kinds of pickups spread across the rooms:
 
 ### Options menu
 
-Music volume, sound effects volume, fullscreen or windowed, and a controls view. Proposal: language (Spanish or English).
+Music volume, sound effects volume, fullscreen or windowed, a controls view and crouch mode (toggle or hold). Proposal: language (Spanish or English).
 
 ### Credits
 
@@ -83,7 +83,7 @@ Unity 6. It is the bootcamp's engine and the one the team knows; it has NavMesh 
 
 - Increases speed and makes noise that nearby enemies can hear. When released, she walks again.
 
-**Crouch:** Control (hold)
+**Crouch:** Ctrl (toggle or hold, depending on the settings)
 
 - Lowers speed, noise and the range at which enemies detect her.
 

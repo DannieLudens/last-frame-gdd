@@ -24,9 +24,9 @@ A run goes through 5 sets of the studio. The first one teaches the mechanics, th
 
 Seen from Ollie's size, the studio is huge: prop boxes, old cameras, animation desks and sheets of paper are walls and hiding spots. Each set is a different recording room. Set 1 works as a tutorial; when she crosses its door, the game randomly picks the order of sets 2, 3 and 4, so there are 6 possible routes. Set 5 is the set of potential ideas, where The Replacement waits.
 
-The AI cartoons patrol, listen and watch. If they see Ollie, they chase her to erase her with their eraser. Each hit takes one of her 3 hearts and makes her bleed ink: for about 6 seconds she leaves a trail of drops that enemies can follow, and hiding does not remove it. If she loses all 3 hearts, she is erased: game over and back to the main menu. Each set also has a time limit before the door is sealed. The studio cameras sweep the room and call an enemy with an alarm. Spotlights expose her and darkness protects her.
+The AI cartoons patrol, listen and watch. If they see Ollie, they chase her to erase her with their eraser. Each hit takes one of her 3 hearts and makes her bleed ink: for about 6 seconds she leaves a trail of drops that enemies can follow, and hiding does not remove it. If she loses all 3 hearts, she is erased: game over and back to the main menu. Sets 2, 3 and 4 have a 3-minute limit; set 1 (tutorial) and set 5 (The Replacement) have none. The studio cameras sweep the room and call an enemy with an alarm. Spotlights expose her and darkness protects her.
 
-Ollie can walk silently, run (fast but noisy) or crouch (slow and almost invisible). Her main weapon is a fountain pen as big as she is, which throws ink drops in an arc toward the cursor; with Q she swaps it for a correction fluid pen for melee attacks. Ink is scarce and carries over from one set to the next. Enemies are made of paper: ink stains them and dissolves them.
+Ollie can walk silently, run (fast but noisy) or crouch (slow and almost invisible). Her main weapon is a fountain pen as big as she is, which throws ink drops in an arc toward the cursor; with Q she swaps it for a correction fluid pen for melee attacks. Ink is scarce and carries over from one set to the next. Enemies are made of paper: one ink drop dissolves them.
 
 Contrast is the visual heart of the game: Ollie and the studio have pencil lines and warm, uneven colors; the enemies are shiny, symmetrical and generic. The intended feeling is quiet tension with the humor of a classic cartoon.
 
@@ -79,7 +79,40 @@ Works that inspire the tone, the style and the mechanics. The Miro board also in
 
 ## Target audience
 
-Players aged 10 and up who enjoy short, cartoon-style stealth games, and young adults interested in classic animation and in the conversation about AI and creativity. Short runs of 5 to 10 minutes, on PC with keyboard and mouse, in the browser.
+Last Frame is aimed at PC players who look for short indie games in the browser, enjoy stealth and the look of classic cartoons, and care about who makes the art in what they play. With its E10+ rating, it is also suitable for younger players and families.
+
+### Market
+
+- Colombia has more than 10 million active players, and Latin America reached about 372.3 million players in 2025, 4.5% more than the year before, according to Newzoo ([Samsung Colombia, 2026](https://news.samsung.com/co/colombia-supera-los-10-millones-de-gamers-la-pantalla-ahora-se-adapta-a-cada-forma-de-jugar)).
+- Gaming is no longer just for kids: in the United States the average player is 36 years old ([ESA, Essential Facts 2025](https://www.theesa.com/annual-esa-study-reveals-video-games-universal-appeal-across-generations/)) and 82% of parents who play do so with their children ([ESA, 2025 data](https://theesa.com/resources/essential-facts-about-the-us-video-game-industry/2025-data)).
+- PC, Last Frame's platform, has a younger and more male audience than the average player ([ESA, Essential Facts 2026](https://gamedev.net/news/3726-esas-stanley-pierre-louis-video-games-are-the-most-popular-and-successful-form/)).
+
+### Segments
+
+- **Primary:** PC players aged 13 to 30 who look for indie games on itch.io. They play in the browser because there is nothing to install: itch.io developers report about 10 times more plays on their browser games than on downloadable ones, especially short games ([itch.io forum](https://itch.io/post/14938889)). That is why the Alpha is WebGL and a run is short.
+- **Secondary:** fans of classic cartoons and of the animation studio as a setting. It is a proven audience: Cuphead passed 5 million copies ([GamesRadar, 2019](https://gamesradar.com/cuphead-celebrates-both-its-second-anniversary-and-5-million-copies-sold-with-a-birthday-sale)) and Bendy and the Ink Machine sold an estimated 533,000 to 1.1 million copies on Steam ([Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/games/622650)). Bendy is horror; Last Frame offers that world as all-ages stealth.
+- **Thematic affinity:** players who value handmade art. 85% of players surveyed by Quantic Foundry have a negative attitude toward generative AI in games, and those who value story the most are the most negative ([Quantic Foundry, December 2025](https://quanticfoundry.com/2025/12/18/gen-ai/)). The Soul vs. Algorithm conflict speaks directly to that player.
+- **Tertiary:** casual players aged 10 and up, and families. The rating is E10+ and there is no blood: ink stains and dissolves.
+
+### What they look for and how the game answers
+
+- **Play without installing, in little time:** WebGL on itch.io and 5 short sets.
+- **Easy-to-read stealth:** clear light and shadow, visible noise and "?" and "!" alerts above enemies.
+- **Replay value:** sets 2 to 4 come in random order, with 6 possible routes.
+- **A story with a message:** a forgotten cartoon against her AI-made copy.
+
+### Player profiles
+
+Fictional profiles to guide design and testing.
+
+- **Valentina, 16, Medellín:** plays on the family PC after school and looks for free games on itch.io. She likes Cuphead and animation videos.
+- **Andrés, 28, Bogotá:** an illustrator who grew up with cartoons on TV. He plays during short breaks and is bothered by AI-made art.
+
+### Risk
+
+This audience rejects AI-made art, and the current enemy design was made with AI (it is declared). If it is not replaced in time, it is better to say so openly on the itch.io page: the enemies are the AI inside the story, and the final art is made by hand.
+
+**To confirm in testing:** how long a full run takes. With a 3-minute limit in sets 2 to 4, it may go past the 5 to 10 minutes estimated in Length of a run.
 
 ## Expected rating
 

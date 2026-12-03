@@ -12,7 +12,7 @@
 
 ### Prólogo: el último cuadro
 
-- Al pulsar Jugar, una cinta vieja muestra el último cuadro en que Ollie salió al aire. La imagen se congela: es su last frame y sale dicho frame al nivel 0.
+- Al pulsar Jugar, una cinta vieja muestra el último cuadro en que Ollie salió al aire. La imagen se congela: ese es su last frame, el último cuadro antes de que la olvidaran.
 - Despierta en un set apagado y entiende que, si nadie la recuerda, la van a borrar.
 
 ### Set 1: el set apagado (tutorial)
