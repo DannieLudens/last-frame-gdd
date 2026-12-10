@@ -66,15 +66,19 @@ PC con teclado y mouse, jugando en el navegador (WebGL) desde itch.io. Requisito
 
 #### Daniel Esteban Ardila Alzate
 
-- Programador.
-- Ataques, vida y combate, game over, comportamiento y pelea de enemigos, gestor de escenas (entrada y salida de escena).
+- Programador y technical writer.
+- Ataques, vida y combate, game over, comportamiento y pelea de enemigos y boss, gestor de escenas y game feel VFX.
+- UX diseño de experiencia de usuario.
 
 #### Oscar Alberto Pinedo Camacho
 
 - Game artist.
-- Diseño y animación de Ollie y de El Reemplazo.
+- Diseño de personajes y animación.
+- Level designer.
 
 #### Laura Muñoz Perez
 
 - UI/UX.
+- Directora creativa.
 - HUD y menús, sistema de diseño y montaje de escenas.
+- Control de calidad de producto.

@@ -48,7 +48,7 @@ Minimal HUD:
 
 - Ollie has up to 3 hearts.
 - Each enemy hit takes a heart and makes her bleed ink for about 6 seconds. With 0 hearts she is erased: she can retry the set up to 2 times; after that it is game over and back to the main menu.
-- The melee attack (correction fluid) takes out the enemy in one hit; from behind and unseen, silently.
+- The melee attack (correction fluid) takes out the enemy in one hit if she attacks from behind, crouched and unseen; otherwise it takes two hits.
 - The ranged attack (pen) uses ink, which is very limited (she can hold 3 drops). Ammo doesn't reset: it carries over from one set to the next.
 
 #### Pickups
@@ -92,7 +92,7 @@ Unity 6. It is the bootcamp's engine and the one the team knows; it has NavMesh 
 **Attack:** Left click
 
 - With the pen: throws an ink drop in an arc toward the mouse. Uses ink.
-- With the correction fluid: melee hit. From behind and unseen, it takes out the enemy silently.
+- With the correction fluid: melee hit. From behind and unseen, it takes out the enemy in one hit; otherwise, in two.
 
 **Swap weapon:** Q
 

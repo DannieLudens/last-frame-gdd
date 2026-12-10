@@ -93,7 +93,7 @@ Caricaturas impresas a laser en papel, siempre sonrientes (sonrisa falsa). Patru
 
 #### Implementación
 
-EnemyAI con NavMeshAgent y una máquina de estados: Patrol, Investigate, Chase y Stunned (manchado). Percepción con Senses 3 (visión, oído, olfato). Una gota de tinta o un golpe de corrector los elimina.
+EnemyAI con NavMeshAgent y una máquina de estados: Patrol, Investigate, Chase y Stunned (manchado). Percepción con Senses 3 (visión, oído, olfato). Una gota de tinta los elimina; el corrector, de un golpe sigiloso o de dos si no lo es.
 
 ### Armas: pluma de tinta y corrector
 
@@ -101,11 +101,11 @@ EnemyAI con NavMeshAgent y una máquina de estados: Patrol, Investigate, Chase y
 
 Ollie lleva dos armas y cambia entre ellas con Q. Con la pluma equipada, clic izquierdo lanza una gota de tinta en arco hacia donde apunta el mouse: un impacto disuelve al enemigo. La munición es limitada: caben 3 gotas, se conservan de un set a otro y se recargan con tinteros, que son pocos: 8 en los 5 sets, más 3 en la arena de El Reemplazo que reaparecen a los 15 segundos. El disparo hace ruido: el enemigo mira qué fue golpeado y luego investiga de dónde vino. Una gota en una cámara la ciega de 2 a 3 segundos. La gota vuela estirada, con una estela morada; al acertar salpica, y al fallar deja una mancha en el piso o en la pared que dura unos 8 segundos.
 
-Con el corrector equipado, clic izquierdo da un golpe cuerpo a cuerpo. Elimina al enemigo de un golpe. Por la espalda y sin ser vista, lo hace en silencio; si el enemigo ya la vio, el golpe hace ruido. Hay un tiempo de espera entre golpes para que no se abuse del ataque.
+Con el corrector equipado, clic izquierdo da un golpe cuerpo a cuerpo. Por la espalda, agachada y sin ser vista, elimina al enemigo de un golpe. Si el enemigo ya la vio, o si lo ataca de frente o de pie, necesita dos golpes: el primero lo congela un segundo y el segundo lo borra. Los golpes del corrector no hacen ruido. Hay un tiempo de espera entre golpes para que no se abuse del ataque.
 
 #### Implementación
 
-WeaponSwitcher alterna entre InkPen y CorrectorMelee con la acción Q del Input System. InkPen toma el punto del suelo con un raycast desde el mouse, calcula el arco y lanza un InkProjectile con Rigidbody que, al impactar, aplica daño y emite ruido. CorrectorMelee revisa si el ataque viene por la espalda (más de 120° desde el frente del enemigo) y si el enemigo está alerta. Caben máximo 3 gotas. InkSplashFx dibuja la salpicadura y las manchas, y EraseFx, cómo se borra el enemigo según el arma.
+WeaponSwitcher alterna entre InkPen y CorrectorMelee con la acción Q del Input System. InkPen toma el punto del suelo con un raycast desde el mouse, calcula el arco y lanza un InkProjectile con Rigidbody que, al impactar, aplica daño y emite ruido. CorrectorMelee revisa si el ataque viene por la espalda (más de 120° desde el frente del enemigo) y si el enemigo está alerta; si no es un golpe sigiloso, el guardia necesita 2 golpes (m_openHitsToErase) y el primero lo congela 1 s. Caben máximo 3 gotas. InkSplashFx dibuja la salpicadura y las manchas, y EraseFx, cómo se borra el enemigo según el arma.
 
 ### Cámaras de seguridad
 

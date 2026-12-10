@@ -46,3 +46,6 @@ Registro de los cambios principales del documento.
 - Efectos de la tinta: la gota con estela, las manchas y cómo se borran los enemigos con cada arma.
 - Equipo: Nerlyn ya no hace parte del equipo y Sebas asume el diseño de sonido. Los costos se recalcularon para 4 personas.
 - Flujo de pantallas actualizado con la derrota, los reintentos y los resultados de cada set.
+- Corrector: elimina de un golpe por la espalda, agachada y sin ser vista; si no, necesita dos golpes (el primero congela al guardia).
+- Enemigos: personajes 38, 68 y 70 del paquete 100 Fantasy Characters, de Blackthornprod.
+- Roles del equipo alineados con la página de itch.io.

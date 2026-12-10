@@ -93,7 +93,7 @@ Cartoons laser-printed on paper, always smiling (a fake smile). They patrol, inv
 
 #### Implementation
 
-EnemyAI with a NavMeshAgent and a state machine: Patrol, Investigate, Chase and Stunned (stained). Perception with Senses 3 (sight, hearing, smell). One ink drop or one correction fluid hit takes them out.
+EnemyAI with a NavMeshAgent and a state machine: Patrol, Investigate, Chase and Stunned (stained). Perception with Senses 3 (sight, hearing, smell). One ink drop takes them out; the correction fluid does it with one stealth hit, or two if it isn't one.
 
 ### Weapons: ink pen and correction fluid
 
@@ -101,11 +101,11 @@ EnemyAI with a NavMeshAgent and a state machine: Patrol, Investigate, Chase and 
 
 Ollie carries two weapons and swaps between them with Q. With the pen equipped, left click throws an ink drop in an arc toward the mouse: one hit dissolves the enemy. Ammo is limited: she can hold 3 drops, they carry over from one set to the next and are refilled with inkwells, which are scarce: 8 across the 5 sets, plus 3 in The Replacement's arena that come back after 15 seconds. Shooting makes noise: the enemy looks at what was hit and then investigates where the shot came from. A drop on a camera blinds it for 2 to 3 seconds. The drop flies stretched out, with a purple trail; on a hit it splashes, and on a miss it leaves a stain on the floor or the wall that lasts about 8 seconds.
 
-With the correction fluid equipped, left click is a melee hit. It takes out the enemy in one hit. From behind and unseen, it is silent; if the enemy has already seen her, the hit makes noise. There is a cooldown between hits so the attack can't be spammed.
+With the correction fluid equipped, left click is a melee hit. From behind, crouched and unseen, it takes out the enemy in one hit. If the enemy has already seen her, or if she hits it from the front or standing up, it takes two hits: the first one freezes it for a second and the second one erases it. Correction fluid hits make no noise. There is a cooldown between hits so the attack can't be spammed.
 
 #### Implementation
 
-WeaponSwitcher swaps between InkPen and CorrectorMelee with the Q action of the Input System. InkPen gets the point on the floor with a raycast from the mouse, calculates the arc and launches an InkProjectile with a Rigidbody that deals damage and emits noise on impact. CorrectorMelee checks whether the attack comes from behind (more than 120° from the enemy's front) and whether the enemy is alert. Proposed starting ammo: 5 drops.
+WeaponSwitcher swaps between InkPen and CorrectorMelee with the Q action of the Input System. InkPen gets the point on the floor with a raycast from the mouse, calculates the arc and launches an InkProjectile with a Rigidbody that deals damage and emits noise on impact. CorrectorMelee checks whether the attack comes from behind (more than 120° from the enemy's front) and whether the enemy is alert; if it is not a stealth hit, the guard needs 2 hits (m_openHitsToErase) and the first one freezes it for 1 s. Proposed starting ammo: 5 drops.
 
 ### Security cameras
 

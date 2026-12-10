@@ -104,7 +104,7 @@ How the project's assets are made and named.
 ### Characters
 
 - Initial sketch of Ollie: we used the classic cartoon style for this classic cartoon adventurer and gave her a rebel-girl outfit to show she is at war with AI-generated images. She also carries weapons and ammo to draw and undraw her enemies at will.
-- Initial design of the AI-made enemies: their look is based on the generic AI-designed characters seen in ads today, and they wear coworker and business clothes as a nod to progress and productivity. This is a reference: the final enemy design is still open.
+- Initial design of the AI-made enemies: their look is based on the generic AI-designed characters seen in ads today, and they wear coworker and business clothes as a nod to progress and productivity. It was only a reference: in the game, the enemies are characters 38, 68 and 70 from the 100 Fantasy Characters pack by Blackthornprod.
 - The Replacement (final boss)
 
 A version of Ollie created by AI to take her place in the studio. It keeps her appearance and holds a fountain pen like hers.

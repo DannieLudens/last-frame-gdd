@@ -104,7 +104,7 @@ Cómo se producen y se nombran los assets del proyecto.
 ### Personajes
 
 - Boceto inicial de Ollie, utilizamos el estilo cartoon clásico para el diseño de está aventurera de caricatura clásica, añadido a esto, incluimos ropa de chica rebelde para indicar que está en guerra con las imágenes generadas por inteligencia artificial, finalmente, el personaje tiene armas y municiones para dibujar y desdibujar a sus enemigos a su antojo.
-- Diseño inicial de los enemigos hechos por la IA, el concepto gráfico de estos personajes se basa en los personajes genéricos diseñados por la IA que se pueden ver hoy en día en anuncios publicitarios, además tienen vestimenta de coworkers y empresarios porque hacen referencia al progreso y la productividad. Es una referencia: el diseño final de los enemigos está por definir.
+- Diseño inicial de los enemigos hechos por la IA, el concepto gráfico de estos personajes se basa en los personajes genéricos diseñados por la IA que se pueden ver hoy en día en anuncios publicitarios, además tienen vestimenta de coworkers y empresarios porque hacen referencia al progreso y la productividad. Fue solo una referencia: en el juego, los enemigos son los personajes 38, 68 y 70 del paquete 100 Fantasy Characters, de Blackthornprod.
 - El Reemplazo (Jefe final)
 
 Una versión de Ollie creada por IA para ocupar su lugar en el estudio. Conserva su apariencia y empuña una pluma estilográfica como la suya.

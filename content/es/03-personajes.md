@@ -27,10 +27,10 @@ assets/img/personajes/protagonista-opciones-color.png | Las seis combinaciones d
 ## Caricaturas de IA (enemigos)
 
 - **Rol:** enemigos comunes. Cantidad por set: mínimo 3, por ajustar en las pruebas.
-- **Concepto:** personajes genéricos como los que hoy se ven en anuncios hechos con IA. La referencia actual los muestra con ropa de oficina y de empresarios (progreso y productividad), pero el diseño final está por definir.
+- **Concepto:** caricaturas genéricas como las que hoy se ven en anuncios hechos con IA. En el juego son los personajes 38, 68 y 70 del paquete 100 Fantasy Characters, de Blackthornprod. La primera referencia, hecha con IA, los mostraba con ropa de oficina y de empresarios (progreso y productividad).
 - **Personalidad:** sonrisa permanente, eficientes, sin emoción.
 - **Aspecto:** líneas perfectas, simetría, colores brillantes y saturados, como impresos en papel. Todo lo contrario al trazo de Ollie.
-- **Comportamiento:** patrullan, investigan ruidos, siguen el rastro de tinta y persiguen con su borrador. Una gota de tinta o un golpe de corrector los elimina; por la espalda y sin ser vista, el corrector lo hace en silencio.
+- **Comportamiento:** patrullan, investigan ruidos, siguen el rastro de tinta y persiguen con su borrador. Una gota de tinta los elimina. El corrector los borra de un golpe por la espalda, agachada y sin ser vista; si no, necesita dos golpes.
 - **Animaciones:** patrullar, investigar, perseguir, golpear con borrador, mancharse, disolverse.
 
 ```galeria

@@ -46,3 +46,6 @@ Record of the main changes to the document.
 - Ink effects: the drop with a trail, the stains and how enemies are erased with each weapon.
 - Team: Nerlyn is no longer on the team and Sebas takes over sound design. Costs were recalculated for 4 people.
 - Screen flow updated with defeat, retries and the results of each set.
+- Correction fluid: one hit from behind, crouched and unseen; otherwise two hits (the first one freezes the guard).
+- Enemies: characters 38, 68 and 70 from the 100 Fantasy Characters pack by Blackthornprod.
+- Team roles aligned with the itch.io page.

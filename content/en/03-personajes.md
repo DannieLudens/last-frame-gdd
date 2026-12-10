@@ -27,10 +27,10 @@ assets/img/personajes/protagonista-opciones-color.png | The six sketch and palet
 ## AI cartoons (enemies)
 
 - **Role:** regular enemies. Number per set: at least 3, to be tuned during testing.
-- **Concept:** generic characters like the ones seen today in ads made with AI. The current reference shows them in office and business clothes (progress and productivity), but the final design is still open.
+- **Concept:** generic cartoons like the ones seen today in ads made with AI. In the game they are characters 38, 68 and 70 from the 100 Fantasy Characters pack by Blackthornprod. The first reference, made with AI, showed them in office and business clothes (progress and productivity).
 - **Personality:** permanent smile, efficient, emotionless.
 - **Look:** perfect lines, symmetry, bright saturated colors, as if printed on paper. The opposite of Ollie's pencil lines.
-- **Behavior:** they patrol, investigate noises, follow the ink trail and chase with their eraser. One ink drop or one correction fluid hit takes them out; from behind and unseen, the correction fluid does it silently.
+- **Behavior:** they patrol, investigate noises, follow the ink trail and chase with their eraser. One ink drop takes them out. The correction fluid erases them with one hit from behind, crouched and unseen; otherwise it takes two hits.
 - **Animations:** patrol, investigate, chase, hit with eraser, get stained, dissolve.
 
 ```galeria

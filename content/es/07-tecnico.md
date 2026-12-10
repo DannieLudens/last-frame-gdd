@@ -48,7 +48,7 @@ HUD mínimo:
 
 - Ollie tiene 3 corazones como máximo.
 - Cada golpe de un enemigo le quita un corazón y la hace sangrar tinta durante unos 6 segundos. Con 0 corazones es borrada: puede reintentar el set hasta 2 veces; después es game over y vuelve al menú principal.
-- El ataque cuerpo a cuerpo (corrector) elimina al enemigo de un golpe; si lo ataca por la espalda sin ser vista, en silencio.
+- El ataque cuerpo a cuerpo (corrector) elimina al enemigo de un golpe si lo ataca por la espalda, agachada y sin ser vista; si no, necesita dos golpes.
 - El ataque a distancia (pluma) consume tinta, que es muy limitada (caben 3 gotas). La munición no se reinicia: se conserva de un set a otro.
 
 #### Recogibles
@@ -92,7 +92,7 @@ Unity 6. Es el motor del bootcamp y el que el equipo conoce; tiene NavMesh para 
 **Atacar:** Clic izquierdo
 
 - Con la pluma: lanza una gota de tinta en arco hacia donde apunta el mouse. Consume tinta.
-- Con el corrector: golpe cuerpo a cuerpo. Por la espalda y sin ser vista, elimina en silencio.
+- Con el corrector: golpe cuerpo a cuerpo. Por la espalda y sin ser vista, elimina de un golpe; si no, de dos.
 
 **Cambiar arma:** Q
 
