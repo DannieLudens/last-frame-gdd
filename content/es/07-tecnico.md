@@ -2,7 +2,7 @@
 
 ## Pantallas
 
-Flujo de pantallas: menú principal; juego (set 1, luego los sets 2 a 4 en orden aleatorio y el set 5); pausa con acceso a opciones o regreso al menú; recuerdo al recoger una cinta; game over al perder los 3 corazones o al acabarse el tiempo, con regreso al menú principal; cinemática final, resultados con calificación y créditos.
+Flujo de pantallas: menú principal; juego (sets 1 a 5, en orden); pausa con acceso a opciones o regreso al menú; recuerdo al recoger una cinta; derrota al perder los 3 corazones o al acabarse el tiempo, con 2 reintentos por set o regreso al menú principal; resultados con nota de S a D al salir de cada set, para continuar o reintentar; cinemática final y créditos.
 
 ```mermaid
 flowchart TD
@@ -10,16 +10,18 @@ flowchart TD
   A --> O[Opciones]
   A --> C[Créditos]
   B --> J[Juego: set actual]
-  J -->|Esc| P[Pausa]
+  J -->|P o Esc| P[Pausa]
   P -->|Reanudar| J
   P -->|Salir| A
   J -->|Recoge la cinta| R[Recuerdo]
   R --> J
-  J -->|Pierde 3 corazones o se acaba el tiempo| G[Game over]
-  G --> A
-  J -->|Vence a El Reemplazo| F[Cinemática final]
-  F --> S[Resultados y calificación S a E]
-  S --> C
+  J -->|Pierde 3 corazones o se acaba el tiempo| G[Derrota]
+  G -->|Reintentar: 2 por set| J
+  G -->|Sin reintentos o Salir| A
+  J -->|Sale por la puerta| S[Resultados del set: nota S a D]
+  S -->|Continuar o Reintentar| J
+  S -->|Después del set 5| F[Cinemática final]
+  F --> C
 ```
 
 ### Pantalla de título
@@ -34,6 +36,7 @@ HUD mínimo:
 - tintero con la tinta disponible: un frasco que se vacía y se llena, sin números;
 - cintas recuperadas (x/5);
 - ojo de sigilo (qué tan visible está);
+- energía para correr: un anillo alrededor del ojo, solo cuando no está lleno;
 - tiempo restante del set (solo en los sets 2, 3 y 4; rojo y titilando en el último minuto);
 - arma equipada (pluma o corrector).
 
@@ -44,9 +47,9 @@ HUD mínimo:
 #### Combate
 
 - Ollie tiene 3 corazones como máximo.
-- Cada golpe de un enemigo le quita un corazón y la hace sangrar tinta durante unos 6 segundos. Con 0 corazones es borrada y es game over: se vuelve al menú principal.
+- Cada golpe de un enemigo le quita un corazón y la hace sangrar tinta durante unos 6 segundos. Con 0 corazones es borrada: puede reintentar el set hasta 2 veces; después es game over y vuelve al menú principal.
 - El ataque cuerpo a cuerpo (corrector) elimina al enemigo de un golpe; si lo ataca por la espalda sin ser vista, en silencio.
-- El ataque a distancia (pluma) consume tinta, que es muy limitada. La munición no se reinicia: se conserva de un set a otro.
+- El ataque a distancia (pluma) consume tinta, que es muy limitada (caben 3 gotas). La munición no se reinicia: se conserva de un set a otro.
 
 #### Recogibles
 
@@ -58,15 +61,14 @@ Tres tipos de objeto recogible repartidos por las salas:
 
 ### Menú de opciones
 
-Volumen de música, volumen de efectos, pantalla completa o ventana, vista de controles y modo de agacharse (alternar o mantener). Propuesta: idioma (español o inglés).
+Volumen de música, volumen de efectos, pantalla completa o ventana y vista de controles. Propuesta: idioma (español o inglés).
 
 ### Créditos
 
-- Juan Sebastián Gravini Contreras: project manager y programador.
+- Juan Sebastián Gravini Contreras: project manager, programador y sound designer.
 - Daniel Esteban Ardila Alzate: programador y UX.
 - Oscar Alberto Pinedo Camacho: game artist.
 - Laura Muñoz Perez: UI/UX.
-- Nerlyn Juliet Carlosama Molina: sound designer y documentación.
 - Además: paquetes de Unity, fuentes (Caprasimo y DynaPuff, licencia OFL), sonidos y música con su licencia, y la declaración del uso de IA.
 
 ## Motor
@@ -83,7 +85,7 @@ Unity 6. Es el motor del bootcamp y el que el equipo conoce; tiene NavMesh para 
 
 - Aumenta la velocidad y produce ruido que los enemigos cercanos pueden oír. Al soltarla, vuelve a caminar.
 
-**Agacharse:** Ctrl (alternar o mantener, según la configuración)
+**Agacharse:** Espacio (mantener) o C (alternar). No se usa Ctrl porque en el navegador Ctrl + W cierra la pestaña
 
 - Reduce la velocidad, el ruido y el rango en que los enemigos la detectan.
 
@@ -100,7 +102,7 @@ Unity 6. Es el motor del bootcamp y el que el equipo conoce; tiene NavMesh para 
 
 - Recoge tinteros, corazones y la cinta.
 
-**Pausa: Esc**
+**Pausa:** P o Esc (en pantalla completa del navegador, Esc solo sale de la pantalla completa)
 
 - Pausa y reanuda la partida. Desde la pausa se puede volver al menú principal.
 

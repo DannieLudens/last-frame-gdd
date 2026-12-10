@@ -77,7 +77,7 @@ assets/img/ui/botones-mancha.png | Ink-blot buttons: normal and highlighted
 assets/img/ui/menu-boceto-a-propuesta.png | From the paper sketch to the main menu proposal
 ```
 
-> [!ia] The menu and HUD proposals were iterated with AI as style exploration; they are not final assets.
+> [!ia] The interface assets start from the team's freehand sketches. ChatGPT interpreted them following the team's palette and design system, and the team made every decision and put them in the game.
 
 ## Asset list
 
@@ -99,7 +99,7 @@ How the project's assets are made and named.
   - VFX_.
   - Example: PF_Enemy_Office, TEX_PropBox_01.
 - **Folders:** Assets/_Project/Art, Audio, Prefabs, Scenes and Scripts; personal tests in Assets/_Sandbox/<name>.
-- **AI use:** the enemy design was made with AI (ChatGPT) and is declared as such. All other assets are made by hand. AI is also used to review code and to look for references, such as moodboards or ideas of how the interfaces could look. Every use of AI is listed in the credits.
+- **AI use:** the art of The Replacement, the splash screens, the prologue frames, the images shown when picking up an item and the interface assets start from the team's freehand sketches. ChatGPT interpreted them following the color palette and design system the team defined; the team made every art direction decision and put them in the game. For The Replacement it is on purpose: she is Ollie's soulless copy. The guards are not AI: they come from the 100 Fantasy Characters pack by Blackthornprod. AI is also used as support for code and documentation, and to look for references. Every use of AI is listed in the credits.
 
 ### Characters
 

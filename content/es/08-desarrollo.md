@@ -7,7 +7,7 @@ Clases principales, de las bases a las derivadas. Los valores son iniciales y se
 ### GameManager (patrón de diseño singleton)
 
 - **Estados:** MainMenu, Playing, Paused, Memory, GameOver y Victory.
-- **Propiedades:** currentState, currentSet, setOrder (sets 2 a 4 barajados), tapesFound (0 a 5), ink, setTimeLeft (lo lleva SetTimer, con los límites de SetTimerSettings: 3 minutos en los sets 2 a 4).
+- **Propiedades:** currentState, currentSet, setOrder (orden fijo de los sets), tapesFound (0 a 5), ink, setTimeLeft (lo lleva SetTimer, con los límites de SetTimerSettings: 3 minutos en los sets 2 a 4).
 - **Métodos:** ChangeState(), StartRun(), LoadNextSet(), GameOver(), ShowResults(), TogglePause().
 - **Eventos:** OnStateChanged, OnTapeFound, OnInkChanged, OnHeartsChanged, OnAlarm. La UI y el audio escuchan estos eventos en lugar de buscar al GameManager.
 
@@ -16,7 +16,8 @@ Clases principales, de las bases a las derivadas. Los valores son iniciales y se
 - **Base:** health, moveSpeed; TakeDamage(), Die().
 - **PlayerController:** hearts 3, walkSpeed 3, runSpeed 6, crouchSpeed 1.5, isBleeding, currentWeapon. Scripts: PlayerMovement, PlayerHealth, InkTrail, WeaponSwitcher, InkPen, CorrectorMelee.
 - **EnemyAI:** health 1, patrolSpeed 2, chaseSpeed 3.5. Estados: Patrol, Investigate, Chase, Stunned. Percepción con Senses 3 (visión, oído, olfato para el rastro).
-- **BossReplacement (El Reemplazo):** deriva de EnemyAI, con 4 de vida y 4 fases; solo recibe daño mientras un proyector (BossProjector) lo hipnotiza. BossDefeatShutdown calma el set al vencerlo.
+- **BossReplacement (El Reemplazo):** deriva de EnemyAI. BossInkFight dirige la pelea (3 vidas, la tinta la ciega 3 s y los tres actos), BossMoveset tiene sus ataques (barrido, lanza y embestida) y BossDarkness apaga la luz del set. BossGate abre la reja cuando se pisan los 5 FloorButton.
+- **SetResults:** calcula la nota de cada set con los datos de GameOverSequence; ResultsUI la muestra en el panel del HUD y RetryChoiceUI pone los botones Continuar y Reintentar.
 
 ### Collectible (base)
 
@@ -95,4 +96,4 @@ Cómo se organiza el código. El singleton es un patrón de diseño, no un princ
 - Jerarquía de escena igual en todas: `--- Managers ---`, `--- Environment ---`, `--- Gameplay ---`, `--- UI ---`, `--- Lighting ---`, `--- Audio ---`.
 - Comentarios en inglés; valores ajustables expuestos en el Inspector.
 - Issues, PRs y commits en inglés. Cada asset va en el mismo commit que su archivo `.meta`.
-- Tablero del equipo en Trello (privado; el enlace está en el Google Doc). Repositorio del juego: [Vacuumgentleman/FinalProject](https://github.com/Vacuumgentleman/FinalProject).
+- Tablero del equipo en Trello (privado; el enlace está en el Google Doc). Repositorio del juego: [Vacuumgentleman/LastFrame](https://github.com/Vacuumgentleman/LastFrame).

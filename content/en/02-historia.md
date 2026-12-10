@@ -20,9 +20,9 @@
 - She learns to move through the shadows and to use the pen and the correction fluid, and finds out that the enemies always smile and erase with an eraser.
 - Her tape shows the sketch in which she was drawn for the first time.
 
-### Sets 2, 3 and 4 (in random order)
+### Sets 2, 3 and 4
 
-- Each set is a different room of the studio, and its tape tells a memory that stands on its own, so the random order doesn't break the story.
+- Each set is a different room of the studio, and its tape tells a memory that stands on its own.
 - Proposed memories: adventures from her own show in which she was drawn, for example acting as a cowgirl, a detective or an explorer.
 
 ### Set 5: the set of potential ideas

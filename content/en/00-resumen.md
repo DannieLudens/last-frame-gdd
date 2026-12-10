@@ -18,13 +18,13 @@ Attack system | You have two attack options: a ranged attack with the ink pen, t
 
 Last Frame is a 3D stealth game with a high-angle camera (from above and at an angle, not fully top-down) and the look of a classic 1980s cartoon. The player controls Ollie, a forgotten cartoon: the star of a cancelled show who wakes up in the classics room of an animation studio, closed for years and now guarded by AI-generated cartoons that are smiling, perfect and printed on paper.
 
-A run goes through 5 sets of the studio. The first one teaches the mechanics, the three in the middle come in random order and the last one is the showdown with The Replacement. In every set Ollie looks for a tape with one of her memories and for the exit door, without being erased. She hides in the dark, avoids noise and, when there is no other way, attacks with her ink pen or her correction fluid.
+A run goes through 5 sets of the studio. The first one teaches the mechanics, the next three are played in order and the last one is the showdown with The Replacement. In every set Ollie looks for a tape with one of her memories and for the exit door, without being erased. She hides in the dark, avoids noise and, when there is no other way, attacks with her ink pen or her correction fluid.
 
 ### Detailed description
 
-Seen from Ollie's size, the studio is huge: prop boxes, old cameras, animation desks and sheets of paper are walls and hiding spots. Each set is a different recording room. Set 1 works as a tutorial; when she crosses its door, the game randomly picks the order of sets 2, 3 and 4, so there are 6 possible routes. Set 5 is the set of potential ideas, where The Replacement waits.
+Seen from Ollie's size, the studio is huge: prop boxes, old cameras, animation desks and sheets of paper are walls and hiding spots. Each set is a different recording room. Set 1 works as a tutorial; then sets 2, 3 and 4 are played in that order. Set 5 is the set of potential ideas, where The Replacement waits.
 
-The AI cartoons patrol, listen and watch. If they see Ollie, they chase her to erase her with their eraser. Each hit takes one of her 3 hearts and makes her bleed ink: for about 6 seconds she leaves a trail of drops that enemies can follow, and hiding does not remove it. If she loses all 3 hearts, she is erased: game over and back to the main menu. Sets 2, 3 and 4 have a 3-minute limit; set 1 (tutorial) and set 5 (The Replacement) have none. The studio cameras sweep the room and call an enemy with an alarm. Spotlights expose her and darkness protects her.
+The AI cartoons patrol, listen and watch. If they see Ollie, they chase her to erase her with their eraser. Each hit takes one of her 3 hearts and makes her bleed ink: for about 6 seconds she leaves a trail of drops that enemies can follow, and hiding does not remove it. If she loses all 3 hearts, she is erased, but she can retry the set up to 2 times; the third time it is game over and back to the main menu. Sets 2, 3 and 4 have a 3-minute limit; set 1 (tutorial) and set 5 (The Replacement) have none. The studio cameras sweep the room and call an enemy with an alarm. Spotlights expose her and darkness protects her.
 
 Ollie can walk silently, run (fast but noisy) or crouch (slow and almost invisible). Her main weapon is a fountain pen as big as she is, which throws ink drops in an arc toward the cursor; with Q she swaps it for a correction fluid pen for melee attacks. Ink is scarce and carries over from one set to the next. Enemies are made of paper: one ink drop dissolves them.
 
@@ -49,7 +49,7 @@ Escape the studio without being erased: go through the 5 sets, recover the tape 
 
 **Dynamics:** watching patrols from the shadows, distracting with noise or an ink shot, choosing between sneaking past or attacking, managing the little ink and the 3 hearts, and shaking off enemies when they follow her ink trail.
 
-**Mechanics:** movement with three speeds; detection by sight, hearing and trail; light and dark zones; cameras with alarms; ink pen with limited ammo; melee correction fluid; weapon swap with Q; 3 hearts; 6-second ink trail; one tape per set; random order of sets 2 to 4; final boss.
+**Mechanics:** movement with three speeds; detection by sight, hearing and trail; light and dark zones; cameras with alarms; ink pen with limited ammo; melee correction fluid; weapon swap with Q; 3 hearts; 6-second ink trail; one tape per set; stamina when running; an S to D grade at the end of each set; final boss.
 
 ## Influences
 
@@ -75,7 +75,7 @@ Works that inspire the tone, the style and the mechanics. The Miro board also in
 
 - The debate between handmade art and AI-generated content becomes a game rule: Ollie hides from perfect, generic enemies.
 - Stealth for all ages: there is no blood; ink stains and dissolves the paper enemies, and Ollie bleeds ink when she is hit.
-- Every run changes: sets 2 to 4 come in random order, and each tape tells a memory that stands on its own.
+- Each set holds a tape with a memory that stands on its own.
 
 ## Target audience
 
@@ -98,7 +98,7 @@ Last Frame is aimed at PC players who look for short indie games in the browser,
 
 - **Play without installing, in little time:** WebGL on itch.io and 5 short sets.
 - **Easy-to-read stealth:** clear light and shadow, visible noise and "?" and "!" alerts above enemies.
-- **Replay value:** sets 2 to 4 come in random order, with 6 possible routes.
+- **Replay value:** each set ends with an S to D grade based on how stealthy Ollie was, which invites the player to replay it and improve it.
 - **A story with a message:** a forgotten cartoon against her AI-made copy.
 
 ### Player profiles
@@ -110,7 +110,7 @@ Fictional profiles to guide design and testing.
 
 ### Risk
 
-This audience rejects AI-made art, and the current enemy design was made with AI (it is declared). If it is not replaced in time, it is better to say so openly on the itch.io page: the enemies are the AI inside the story, and the final art is made by hand.
+This audience rejects AI-made art, and the game uses it for The Replacement, the splash screens, the prologue, the pickup images and the interface (it is declared in Assets Needed). It is better to say so openly on the itch.io page: The Replacement is the AI inside the story, and every art direction decision belongs to the team.
 
 **To confirm in testing:** how long a full run takes. With a 3-minute limit in sets 2 to 4, it may go past the 5 to 10 minutes estimated in Length of a run.
 

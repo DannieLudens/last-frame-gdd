@@ -7,12 +7,12 @@ Development runs from November 24 to December 7, 2026, with a 9:00 to 17:00 work
 - Sprint 1, core mechanics: due Thursday, November 26, 4:15 p.m.
 - Sprint 2, Alpha on itch.io: due Thursday, December 3, 9:30 a.m.
 - December 4: feature freeze. From then on, only bug fixes and polish.
-- Sprint 3, Beta on itch.io: due Monday, December 7, 4:15 p.m. Final build and tests of the 6 possible room combinations.
+- Sprint 3, Beta on itch.io: due Monday, December 7, 4:15 p.m. Final build and tests of the full run.
 - Game Connect: Friday, December 11, 9:15 a.m. Pitch to publishers.
 
 ## Length of a run
 
-**Proposal:** between 5 and 10 minutes for a full run (5 rooms). The order of the 3 middle rooms is random, so the run can be replayed with a different route.
+**Proposal:** between 5 and 10 minutes for a full run (5 rooms).
 
 ## Costs
 
@@ -21,9 +21,9 @@ The team isn't paid (it is a bootcamp project), but for the pitch we estimate ho
 ### Team
 
 - **Salaries:** 2 programmers (Sebas and Daniel) at **COP 2,812,680 per month**, the average salary of a junior developer in Colombia ([Indeed, September 2026](https://co.indeed.com/career/junior-developer/salaries)).
-- **Salaries:** 3 art, UI and sound profiles (Oscar, Laura and Nerlyn) at **COP 2,500,000 per month**, the fee in a real junior graphic designer job posting (Computrabajo). We found no specific reference for junior sound design, so we used the same one.
+- **Salaries:** 2 art and UI profiles (Oscar and Laura) at **COP 2,500,000 per month**, the fee in a real junior graphic designer job posting (Computrabajo). Sound design is done by Sebas, as part of his programmer salary.
 - **Employer costs:** about 52% on top of the salary for benefits, social security and payroll taxes ([hacecuentas.com, Colombian benefits calculator](https://hacecuentas.com/co/calculadora-pcs-prestaciones-sociales-colombia-percent-salario)), plus the digital connectivity allowance of COP 249,095 per month for salaries up to 2 minimum wages (since the team works remotely, it replaces the transport allowance and has the same value) (2026 minimum wage: COP 1,750,905, Decree 1470 of 2025).
-- **Team total:** COP 13,125,360 in salaries + 52% = COP 19,950,547, plus allowances of COP 1,245,475 = COP 21,196,022 per month. **For 3 weeks: COP 15,897,017**.
+- **Team total:** COP 10,625,360 in salaries + 52% = COP 16,150,547, plus allowances of COP 996,380 = COP 17,146,927 per month. **For 3 weeks: COP 12,860,195**.
 
 ### Software and licenses (1 month)
 
@@ -43,14 +43,14 @@ The team isn't paid (it is a bootcamp project), but for the pitch we estimate ho
 
 ### Equipment and services (our own estimate)
 
-- **Computers:** 5 computers of about COP 4,000,000 each, depreciated over 36 months: COP 111,111 per month each. For 3 weeks: COP 416,667.
-- **Internet and power:** about COP 120,000 per person per month. For 3 weeks: COP 450,000.
+- **Computers:** 4 computers of about COP 4,000,000 each, depreciated over 36 months: COP 111,111 per month each. For 3 weeks: COP 333,333.
+- **Internet and power:** about COP 120,000 per person per month. For 3 weeks: COP 360,000.
 
 ### Total
 
-- **Project subtotal:** COP 17,411,959.
-- **Contingency:** 10%: COP 1,741,196.
-- **Estimated production cost:** about **COP 19.2 million (around US$5,790)** for 3 weeks of production. So far, the team's real spending is the Asset Store packages and personal subscriptions.
+- **Project subtotal:** COP 14,201,803.
+- **Contingency:** 10%: COP 1,420,180.
+- **Estimated production cost:** about **COP 15.6 million (around US$4,720)** for 3 weeks of production. So far, the team's real spending is the Asset Store packages and personal subscriptions.
 
 ## Platforms
 
@@ -60,8 +60,9 @@ PC with keyboard and mouse, playing in the browser (WebGL) on itch.io. Estimated
 
 #### Juan Sebastián Gravini Contreras
 
-- Project manager and programmer.
-- Senses 3 setup (sight, hearing, smell, light), cameras and alarm, noise and darkness.
+- Project manager, programmer and sound designer.
+- Design of the 5 sets; Senses 3 setup (sight, hearing, smell, light), cameras and alarm, noise and darkness.
+- Sound design: music and sound effects.
 
 #### Daniel Esteban Ardila Alzate
 
@@ -71,14 +72,9 @@ PC with keyboard and mouse, playing in the browser (WebGL) on itch.io. Estimated
 #### Oscar Alberto Pinedo Camacho
 
 - Game artist.
-- Scenes: layout of the 5 rooms and building them with Laura.
-
-#### Nerlyn Juliet Carlosama Molina
-
-- Sound designer.
-- Sound and documentation: Miro, sounds and music.
+- Design and animation of Ollie and The Replacement.
 
 #### Laura Muñoz Perez
 
 - UI/UX.
-- HUD and menus, design system and building scenes with Oscar.
+- HUD and menus, design system and building scenes.

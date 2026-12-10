@@ -20,9 +20,9 @@
 - Aprende a moverse en la sombra, a usar la pluma y el corrector, y descubre que los enemigos sonríen siempre y borran con un borrador.
 - Su cinta muestra el boceto en que la dibujaron por primera vez.
 
-### Sets 2, 3 y 4 (en orden aleatorio)
+### Sets 2, 3 y 4
 
-- Cada set es una sala distinta del estudio y su cinta cuenta un recuerdo que se entiende solo, así el orden aleatorio no rompe la historia.
+- Cada set es una sala distinta del estudio y su cinta cuenta un recuerdo que se entiende solo.
 - Recuerdos propuestos: aventuras de su propio show en las que fue dibujada, por ejemplo actuando como vaquera, como detective o como exploradora.
 
 ### Set 5: el set de ideas potenciales

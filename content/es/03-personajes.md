@@ -37,21 +37,21 @@ assets/img/personajes/protagonista-opciones-color.png | Las seis combinaciones d
 assets/img/personajes/enemigos-referencia.png | Referencia actual de los enemigos
 ```
 
-> [!ia] Esta referencia de los enemigos se hizo con IA (ChatGPT). El diseño final está por definir.
+> [!ia] Esta primera referencia de los enemigos se hizo con IA (ChatGPT). En el juego, los guardias son del paquete 100 Fantasy Characters, de Blackthornprod.
 
 ## El Reemplazo (jefe final)
 
-- **Rol:** jefe del set 5.
-- **Concepto:** una copia de Ollie perfeccionada con IA, pero sin alma, hecha para sustituirla del todo. Oscar hace el boceto.
+- **Rol:** jefe del set 5, en la pelea "Mancha la copia".
+- **Concepto:** una copia de Ollie hecha con IA a partir de sus dibujos y de sus recuerdos: perfecta, pero sin alma, hecha para sustituirla del todo. No es una IA: la hicieron con IA, con arte perfecto basado en el arte de otros. Diseño y animación: Oscar.
 - **Aspecto:** el mismo diseño de ella, pero perfecto, vectorial y brillante, sin trazo a mano.
-- **Comportamiento:** patrulla, oye, huele y persigue como las caricaturas de IA, pero mientras está despierto la tinta y el corrector no le hacen daño.
-- **Proyectores:** en el set 5 hay 4 proyectores de cine. Ollie pulsa E en uno para proyectar uno de sus recuerdos; El Reemplazo camina hasta la pantalla y queda hipnotizado 4 segundos. Solo entonces la tinta o el corrector le quitan 1 de vida, y el golpe lo despierta. Cada proyector se usa una vez.
-- **Vida y fases:** 4 de vida, una por proyector. Ensayo (4): persigue a 3,5 m/s y golpea cada 1,2 s. Copia (3): 3,9 m/s, golpea cada 1,05 s y llama a 1 guardia. Doble (2): 4,3 m/s, cada 0,9 s y llama a 2 guardias. Corte final (1): 4,7 m/s, cada 0,8 s y llama a 3 guardias. Ollie corriendo va a 6 m/s. Los valores se ajustan en las pruebas.
-- **Barra de vida:** arriba de la pantalla, con su nombre y la fase actual.
-- **Al vencerlo:** se disuelve y suelta la última cinta; las caricaturas que quedan se disuelven y las cámaras se apagan.
+- **Comportamiento:** para llegar a ella hay que pisar los 5 botones del piso del set 5, que abren la reja del archivo. Cuando Ollie entra, la reja se cierra, se apagan las luces y los recuerdos 1 a 3 salen de las pantallas: con ellos se dibuja El Reemplazo.
+- **Regla:** la tinta la mancha y la ciega 3 segundos. Ciega, mareada o golpeada por la espalda sin que vea a Ollie, cualquier golpe de tinta o de corrector le quita una vida. Si persigue a Ollie y la tiene de frente, bloquea la tinta, salvo justo después de atacar.
+- **Vida y actos:** 3 vidas, una por cada recuerdo que robó; con cada golpe, un recuerdo sale de ella y vuelve a su proyector. Acto 1, te busca: a oscuras, se porta como un guardia, pero ve más lejos y es más rápida; el primer golpe lo deshace con Ctrl+Z, y después salta cada 6 segundos y lanza la lanza de lejos. Acto 2, se copia: aparecen 4 copias falsas junto a la real; cualquier golpe revienta una falsa, y si no se le pega a la real a tiempo, se vuelve a copiar. Acto 3, se rompe: embiste, y si choca contra una pared queda mareada 3 segundos. Al empezar cada acto, una tarjeta dice qué hacer, y los diálogos esperan a que se pulse una tecla. Los valores se ajustan en las pruebas.
+- **Barra de vida:** arriba de la pantalla, dividida en 3 partes, una por vida.
+- **Final:** sin recuerdos, cae de rodillas. Ollie pulsa E en el proyector 4 y le muestra su último cuadro, el único recuerdo que nunca salió al aire y que por eso no pudo copiar. El Reemplazo cae y se deshace en píxeles, las cámaras se apagan y se abre la bóveda.
 
 ```galeria
 assets/img/personajes/reemplazo-referencia-ia.png | El Reemplazo: Ollie "perfeccionada" por IA
 ```
 
-> [!ia] Esta imagen se generó con IA a partir del diseño de Ollie. Sirve como referencia de El Reemplazo justamente por eso: es la versión perfecta y sin alma. Oscar hace el boceto final.
+> [!ia] Esta imagen se generó con IA a partir del diseño de Ollie. Sirve como referencia de El Reemplazo justamente por eso: es la versión perfecta y sin alma. Diseño y animación finales: Oscar.

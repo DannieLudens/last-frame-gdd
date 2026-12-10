@@ -72,6 +72,10 @@
       "archivo": "09-arte.md"
     },
     {
+      "id": "progresion",
+      "archivo": "extras/progresion.md"
+    },
+    {
       "id": "audio",
       "archivo": "10-audio.md"
     },

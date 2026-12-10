@@ -18,7 +18,7 @@ La meta es de 3 a 5 pruebas de usabilidad con el Alpha (3 de diciembre) y 5 beta
 - **Comunidades de Discord de juegos indie y de sigilo (4 al 6 de diciembre):** 1 o 2 jugadores del género.
 - **Amigos y familia que juegan en PC (4 al 6 de diciembre):** 1 o 2 jugadores casuales de 10 años en adelante.
 - **Cómo se hace cada prueba:** el tester abre el enlace de itch.io sin explicación previa, un integrante observa y anota dónde se atasca sin ayudarle, y al final el tester llena el formulario (unos 3 minutos).
-- **Preguntas del formulario:** hasta qué set llegó y si venció a El Reemplazo; de 1 a 5, controles, sigilo, arte, sonido e historia; si entendió el set 1 sin ayuda; qué fue lo más frustrante; qué le gustó más; si lo jugaría otra vez con otro orden de sets.
+- **Preguntas del formulario:** hasta qué set llegó y si venció a El Reemplazo; de 1 a 5, controles, sigilo, arte, sonido e historia; si entendió el set 1 sin ayuda; qué fue lo más frustrante; qué le gustó más; si lo jugaría otra vez.
 
 ## Industria local
 

@@ -7,7 +7,7 @@ Main classes, from base to derived. Values are starting points that will be tune
 ### GameManager (singleton design pattern)
 
 - **States:** MainMenu, Playing, Paused, Memory, GameOver and Victory.
-- **Properties:** currentState, currentSet, setOrder (sets 2 to 4 shuffled), tapesFound (0 to 5), ink, setTimeLeft (tracked by SetTimer, with the limits in SetTimerSettings: 3 minutes in sets 2 to 4).
+- **Properties:** currentState, currentSet, setOrder (fixed order of the sets), tapesFound (0 to 5), ink, setTimeLeft (tracked by SetTimer, with the limits in SetTimerSettings: 3 minutes in sets 2 to 4).
 - **Methods:** ChangeState(), StartRun(), LoadNextSet(), GameOver(), ShowResults(), TogglePause().
 - **Events:** OnStateChanged, OnTapeFound, OnInkChanged, OnHeartsChanged, OnAlarm. The UI and audio listen to these events instead of looking for the GameManager.
 
@@ -16,7 +16,8 @@ Main classes, from base to derived. Values are starting points that will be tune
 - **Base:** health, moveSpeed; TakeDamage(), Die().
 - **PlayerController:** hearts 3, walkSpeed 3, runSpeed 6, crouchSpeed 1.5, isBleeding, currentWeapon. Scripts: PlayerMovement, PlayerHealth, InkTrail, WeaponSwitcher, InkPen, CorrectorMelee.
 - **EnemyAI:** health 1, patrolSpeed 2, chaseSpeed 3.5. States: Patrol, Investigate, Chase, Stunned. Perception with Senses 3 (sight, hearing, smell for the trail).
-- **BossReplacement (The Replacement):** derived from EnemyAI, with 4 health and 4 phases; it only takes damage while a projector (BossProjector) hypnotizes it. BossDefeatShutdown calms the set down when it is defeated.
+- **BossReplacement (The Replacement):** derived from EnemyAI. BossInkFight runs the fight (3 lives, ink blinds her for 3 s, and the three acts), BossMoveset holds her attacks (sweep, spear and charge) and BossDarkness turns off the set's lights. BossGate opens the gate when the 5 FloorButtons are pressed.
+- **SetResults:** works out each set's grade from GameOverSequence's data; ResultsUI shows it in the HUD panel and RetryChoiceUI adds the Continue and Retry buttons.
 
 ### Collectible (base)
 
@@ -95,4 +96,4 @@ How the code is organized. The singleton is a design pattern, not a principle; b
 - The same scene hierarchy in every scene: `--- Managers ---`, `--- Environment ---`, `--- Gameplay ---`, `--- UI ---`, `--- Lighting ---`, `--- Audio ---`.
 - Comments in English; tunable values exposed in the Inspector.
 - Issues, PRs and commits in English. Each asset goes in the same commit as its `.meta` file.
-- Team board on Trello (private; the link is in the Google Doc). Game repository: [Vacuumgentleman/FinalProject](https://github.com/Vacuumgentleman/FinalProject).
+- Team board on Trello (private; the link is in the Google Doc). Game repository: [Vacuumgentleman/LastFrame](https://github.com/Vacuumgentleman/LastFrame).

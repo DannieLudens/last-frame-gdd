@@ -37,21 +37,21 @@ assets/img/personajes/protagonista-opciones-color.png | The six sketch and palet
 assets/img/personajes/enemigos-referencia.png | Current enemy reference
 ```
 
-> [!ia] This enemy reference was made with AI (ChatGPT). The final design is still open.
+> [!ia] This first enemy reference was made with AI (ChatGPT). In the game, the guards come from the 100 Fantasy Characters pack by Blackthornprod.
 
 ## The Replacement (final boss)
 
-- **Role:** boss of set 5.
-- **Concept:** a copy of Ollie perfected with AI, but soulless, made to replace her for good. Oscar is drawing the sketch.
+- **Role:** boss of set 5, in the fight "Mancha la copia" (Stain the copy).
+- **Concept:** a copy of Ollie made with AI from her drawings and her memories: perfect, but soulless, made to replace her for good. She isn't an AI: she was made with AI, with perfect art based on other people's art. Design and animation: Oscar.
 - **Look:** the same design as hers, but perfect, vector-like and shiny, with no hand-drawn lines.
-- **Behavior:** patrols, listens, smells and chases like the AI cartoons, but while it is awake, ink and correction fluid do not hurt him.
-- **Projectors:** set 5 has 4 film projectors. Ollie presses E on one to project one of her memories; The Replacement walks up to the screen and stays hypnotized for 4 seconds. Only then do ink or correction fluid take 1 health, and the hit wakes it up. Each projector can be used once.
-- **Health and phases:** 4 health, one per projector. Rehearsal (4): chases at 3.5 m/s and strikes every 1.2 s. Copy (3): 3.9 m/s, strikes every 1.05 s and calls 1 guard. Double (2): 4.3 m/s, every 0.9 s and calls 2 guards. Final cut (1): 4.7 m/s, every 0.8 s and calls 3 guards. Ollie runs at 6 m/s. Values will be tuned during testing.
-- **Health bar:** at the top of the screen, with its name and the current phase.
-- **When defeated:** it dissolves and drops the last tape; the remaining cartoons dissolve and the cameras shut down.
+- **Behavior:** to reach her, Ollie has to step on the 5 floor buttons of set 5, which open the archive gate. When Ollie walks in, the gate closes, the lights go out and memories 1 to 3 come out of the screens: The Replacement is drawn with them.
+- **Rule:** ink stains her and blinds her for 3 seconds. Blinded, dizzy or hit from behind without seeing Ollie, any ink or correction fluid hit takes one of her lives. If she is chasing Ollie and facing her, she blocks the ink, except right after attacking.
+- **Lives and acts:** 3 lives, one for each memory she stole; with each hit, a memory leaves her and goes back to its projector. Act 1, she hunts you: in the dark, she acts like a guard, but sees farther and is faster; she undoes the first hit with Ctrl+Z, and after that she jumps every 6 seconds and throws her spear from afar. Act 2, she copies herself: 4 fake copies appear next to the real one; any hit pops a fake one, and if the real one isn't hit in time, she copies herself again. Act 3, she breaks: she charges, and if she crashes into a wall she is dizzy for 3 seconds. At the start of each act a card says what to do, and the dialogue waits for a key press. Values will be tuned during testing.
+- **Health bar:** at the top of the screen, split into 3 parts, one per life.
+- **Ending:** with no memories left, she falls to her knees. Ollie presses E on projector 4 and shows her last frame, the only memory that never aired and that, for that reason, she couldn't copy. The Replacement falls and breaks apart into pixels, the cameras shut down and the vault opens.
 
 ```galeria
 assets/img/personajes/reemplazo-referencia-ia.png | The Replacement: Ollie "perfected" by AI
 ```
 
-> [!ia] This image was generated with AI from Ollie's design. That is exactly why it works as a reference for The Replacement: it is the perfect, soulless version. Oscar is drawing the final sketch.
+> [!ia] This image was generated with AI from Ollie's design. That is exactly why it works as a reference for The Replacement: it is the perfect, soulless version. Final design and animation: Oscar.

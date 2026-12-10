@@ -1,60 +1,69 @@
 # Progresión visual
 
-Cómo pasó el juego de primitivas a arte final, con las iteraciones y las opciones descartadas. Ningún asset aparece de la nada: cada etapa muestra de dónde vino.
+El destino visual se definió antes del primer bloque: un estudio de animación de madera, de noche, con luz cálida. Entre el 26 de noviembre y el 6 de diciembre, el juego pasó de cápsulas y cajas a ese look.
 
-## Del playground al juego
+## Etapas
 
 ```etapas
-Playground con primitivas | [[Fecha]]
-Exploración de arte | [[Fecha]]
-Imagen objetivo | [[Fecha]] | hito
-Greybox del nivel | [[Fecha]]
-Primer pase de arte | [[Fecha]]
-Alpha | [[Fecha]] | hito
-Beta | [[Fecha]] | hito
+Prototipo | 26–27 nov
+Blockout (v1–v4) | 28 nov
+Vista de juego (v5) | 28 nov
+Pruebas de estilo (v6–v9) | 28 nov
+Look final (v10) | 28 nov | hito
+Integrado | 29 nov
+Alpha | 3 dic | hito
+Beta | 5–6 dic | hito
 ```
 
-## Mecánicas: playground con primitivas
+| Etapa | Fecha | Qué cambió |
+| --- | --- | --- |
+| Prototipo | 26–27 nov | Ollie y los guardias son cápsulas de color, con textos de depuración |
+| Blockout (v1–v4) | 28 nov | Colores lisos para probar la planta, las rutas y los escondites |
+| Vista de juego (v5) | 28 nov | Primera cámara de juego y sombras toon |
+| Pruebas de estilo (v6–v9) | 28 nov | Solo en el Set 1: cuatro paletas y cuatro luces; el piso de cuadros pasa a madera |
+| Look final (v10) | 28 nov | Los cinco sets pasan a tonos morados y vino con focos cálidos |
+| Integrado | 29 nov | Ollie, guardias, HUD y haz de las cámaras |
+| Alpha | 3 dic | Ollie animada, guardias nuevos con cono de visión, reloj, menú y pantallas |
+| Beta | 5–6 dic | El Reemplazo animado, conos suaves, puertas 3D, textos animados y tomas de cámara |
 
-Las mismas tomas, desde las cámaras fijas `CaptureCam_NN` de cada escena. Arrastra el control para comparar.
+## Los sets
 
-```antes-despues
-assets/img/progresion/playground-01.png | assets/img/progresion/beta-01.png | [[Toma 01: playground (fecha) frente a Beta (fecha)]]
-```
-
-## Exploración de arte
-
-Opciones que se consideraron y por qué se eligió una.
-
-```galeria
-assets/img/progresion/estilo-opcion-a.png | [[Opción A: por qué no]]
-assets/img/progresion/estilo-opcion-b.png | [[Opción B: por qué no]]
-assets/img/progresion/estilo-opcion-c.png | [[Opción C: la elegida y por qué]]
-```
-
-## Iteraciones del personaje
-
-```galeria
-assets/img/progresion/personaje-v1.png | [[v1: boceto]]
-assets/img/progresion/personaje-v2.png | [[v2: qué cambió]]
-assets/img/progresion/personaje-v3.png | [[v3: versión final]]
-```
-
-## El nivel: greybox, pase de arte y pulido
-
-```antes-despues
-assets/img/progresion/nivel-greybox.png | assets/img/progresion/nivel-alpha.png | [[Greybox frente a Alpha]]
-assets/img/progresion/nivel-alpha.png | assets/img/progresion/nivel-beta.png | [[Alpha frente a Beta: cambios por comentarios de testers]]
-```
-
-## Registro de etapas
-
-| Etapa | Fecha | Qué cambió | Por qué |
+| Set | Empezó como | Look final | En la Beta |
 | --- | --- | --- | --- |
-| Playground | [[Fecha]] | [[Mecánicas con primitivas]] | [[Probar antes de producir arte]] |
-| Imagen objetivo | [[Fecha]] | [[Estilo definido]] | [[Congelar la identidad]] |
-| Primer pase de arte | [[Fecha]] | [[Qué]] | [[Por qué]] |
-| Alpha | [[Fecha]] | [[Qué]] | [[Por qué]] |
-| Beta | [[Fecha]] | [[Qué]] | [[Por qué]] |
+| 1 · Oficinas del estudio | Piso de cuadros y muros crema | Madera oscura y muros morados | Tutorial, barricada de cajas y letrero ON AIR |
+| 2 · Plató B de noche | Planta casi negra con tres luces | Focos ovalados y árboles en silueta | Cajas rompibles y panel de alarma |
+| 3 · Almacén y jardín | Jardín verde y almacén gris | Jardín morado y vitrina iluminada | Cajas rompibles y panel de alarma |
+| 4 · Estudio de sonido | Rojo, crema y cuadros | Vino y rojo intenso | Cajas rompibles y panel de alarma |
+| 5 · Backlot y archivo | Exterior a pleno color con río azul | Noche morada y archivo de madera | Reja, bóveda y sala de cine final |
 
-> [!nota] Cómo capturar: siempre desde las cámaras fijas `CaptureCam_NN`, a 1920 × 1080; clips con Unity Recorder; cada versión de arte en un archivo aparte (`Player_v1`, `Player_v2`). Nombres: `AAAA-MM-DD_Etapa_Tema_NN.png`.
+Cada set, del blockout (28 de noviembre) a la Alpha (3 de diciembre). Arrastra el control para comparar.
+
+```antes-despues
+assets/img/progresion/set1-blockout.jpg | assets/img/progresion/set1-alpha.jpg | Set 1 · Oficinas del estudio
+assets/img/progresion/set2-blockout.jpg | assets/img/progresion/set2-alpha.jpg | Set 2 · Plató B de noche
+assets/img/progresion/set3-blockout.jpg | assets/img/progresion/set3-alpha.jpg | Set 3 · Almacén y jardín
+assets/img/progresion/set4-blockout.jpg | assets/img/progresion/set4-alpha.jpg | Set 4 · Estudio de sonido
+assets/img/progresion/set5-blockout.jpg | assets/img/progresion/set5-alpha.jpg | Set 5 · Backlot y archivo
+```
+
+Pruebas de estilo en la recepción del Set 1:
+
+```galeria
+assets/img/progresion/estilo-v7d.jpg | v7d: paleta saturada
+assets/img/progresion/estilo-v9.jpg | v9: piso de madera
+assets/img/progresion/estilo-v10.jpg | v10: look final
+```
+
+## Personajes e interfaz
+
+| Elemento | Primera versión | Versión actual |
+| --- | --- | --- |
+| Ollie | Cápsula blanca | Sprites animados |
+| Guardias | Cápsulas de color; luego, nutria y capibara | Personajes de Blackthornprod |
+| El Reemplazo | Copia del capibara | Personaje propio animado, con lanza |
+| Detección | Líneas y números de depuración | "?", "!" y cono suave en el suelo |
+| Menú y pantallas | Provisionales, hechas por código | Cortinas, bombillos y manchas de tinta |
+
+## Antes y ahora
+
+El GDD Full compara siete momentos del juego antes y en la Beta: un guardia en alerta, el inicio del Set 1, la puerta de salida sin y con la cinta, la pantalla de derrota, la pelea con El Reemplazo, el menú principal y el archivo del Set 5.

@@ -77,7 +77,7 @@ assets/img/ui/botones-mancha.png | Botones de mancha: normal y resaltado
 assets/img/ui/menu-boceto-a-propuesta.png | Del boceto en papel a la propuesta del menú principal
 ```
 
-> [!ia] Las propuestas del menú y del HUD se iteraron con IA como exploración de estilo; no son assets finales.
+> [!ia] Los assets de la interfaz parten de bocetos del equipo, dibujados a mano alzada. ChatGPT los interpretó según la paleta y el sistema de diseño del equipo, que tomó cada decisión y los implementó en el juego.
 
 ## Lista de assets
 
@@ -99,7 +99,7 @@ Cómo se producen y se nombran los assets del proyecto.
   - VFX_.
   - Ejemplo: PF_Enemy_Office, TEX_PropBox_01.
 - **Carpetas:** Assets/_Project/Art, Audio, Prefabs, Scenes y Scripts; pruebas personales en Assets/_Sandbox/<nombre>.
-- **Uso de IA:** el diseño de los enemigos se hizo con IA (ChatGPT) y así se declara. Los demás assets se hacen a mano. La IA también se usa para revisar código, para buscar referencias, como moodboards o ideas de cómo podrían verse las interfaces. Todo uso de IA se anota en los créditos.
+- **Uso de IA:** el arte de El Reemplazo, las pantallas de splash, los cuadros del prólogo, las imágenes que se ven al recoger un objeto y los assets de la interfaz parten de bocetos del equipo, dibujados a mano alzada. ChatGPT los interpretó según la paleta de colores y el sistema de diseño que definió el equipo, que tomó cada decisión de dirección y los implementó en el juego. En El Reemplazo es a propósito: es la copia sin alma de Ollie. Los guardias no son de IA: son del paquete 100 Fantasy Characters, de Blackthornprod. La IA también se usa como apoyo en el código y la documentación, y para buscar referencias. Todo uso de IA se anota en los créditos.
 
 ### Personajes
 

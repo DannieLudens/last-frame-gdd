@@ -14,4 +14,4 @@ Price US$4.99: net per sale of US$4.49 on itch.io (90%) and US$3.49 on Steam (70
 - **Base:** 1,500 copies = about US$5,240.
 - **Optimistic:** 5,000 copies = about US$17,465.
 
-Covering the estimated production cost (about US$5,790) takes around 1,660 copies on Steam or 1,290 on itch.io. Little money is expected in phase 1: if 1,000 people play it and 2% pay US$2 on average, that would be about US$36 net.
+Covering the estimated production cost (about US$4,720) takes around 1,350 copies on Steam or 1,050 on itch.io. Little money is expected in phase 1: if 1,000 people play it and 2% pay US$2 on average, that would be about US$36 net.

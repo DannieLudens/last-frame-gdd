@@ -18,7 +18,7 @@ The goal is 3 to 5 usability tests with the Alpha (December 3) and 5 beta tester
 - **Indie and stealth Discord communities (December 4 to 6):** 1 or 2 players of the genre.
 - **Friends and family who play on PC (December 4 to 6):** 1 or 2 casual players aged 10 and up.
 - **How each test works:** the tester opens the itch.io link with no prior explanation, a team member watches and notes where they get stuck without helping, and at the end the tester fills in the form (about 3 minutes).
-- **Form questions:** which set they reached and whether they beat The Replacement; a 1 to 5 rating for controls, stealth, art, sound and story; whether they understood set 1 without help; what was most frustrating; what they liked most; whether they would play again with a different set order.
+- **Form questions:** which set they reached and whether they beat The Replacement; a 1 to 5 rating for controls, stealth, art, sound and story; whether they understood set 1 without help; what was most frustrating; what they liked most; whether they would play again.
 
 ## Local industry
 

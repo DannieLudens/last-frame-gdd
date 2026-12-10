@@ -4,24 +4,23 @@
 
 ## Team policy
 
-**The current enemy design was made with AI (ChatGPT) and is declared as such.** That image is today's reference; the final design is still open.
+**The art of The Replacement, the splash screens, the prologue frames, the images shown when picking up an item and the interface assets start from the team's freehand sketches.** ChatGPT interpreted them following the color palette and design system the team defined; the team made every art direction decision and put them in the game.
 
-All other assets (Ollie, environment, props, UI and logo) are made by hand by the team in Photoshop, Figma and Blender.
+For The Replacement it is on purpose: she is Ollie's soulless copy, made with AI from other people's art.
 
-AI is used as a tool in the process:
+The guards are not AI: they come from the 100 Fantasy Characters pack by Blackthornprod. The first enemy reference was made with AI and is no longer used.
 
-- Building moodboards and finding style references.
-- Exploring ideas of how the interfaces could look (the HUD sketches on Miro were iterated with AI).
-- Help writing and organizing the GDD.
+AI is also used as support for code and documentation, and to look for references, such as moodboards or interface ideas.
 
 ## Usage log
 
 | Tool | What it was used for | Where | Who |
 | --- | --- | --- | --- |
-| ChatGPT | Enemy design (current reference) | Characters | Laura Muñoz Perez |
+| ChatGPT | Interpreting the team's sketches: The Replacement, splash, prologue, pickup images and interface assets | Characters, art and UI | Team |
+| ChatGPT | First enemy reference (no longer used) | Characters | Laura Muñoz Perez |
 | ChatGPT | Moodboards and interface ideas | Art and UI | Laura Muñoz Perez |
-| Claude | Writing and reviewing the GDD and this website | Documentation | Daniel |
+| Claude | Support with code, writing and reviewing the GDD and this website | Code and documentation | Daniel |
 
 ## Where it is declared
 
-[[In this document, on the game's page and in the presentations.]]
+In this document, in the GDD's asset list, in the game credits and on the itch.io page.

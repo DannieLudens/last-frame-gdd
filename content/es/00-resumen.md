@@ -18,13 +18,13 @@ Sistema de ataque | Tienes dos opciones de ataque, un ataque a distancia con la 
 
 Last Frame es un juego de sigilo en 3D con cámara en picado (desde arriba y en ángulo, no del todo cenital) y estética de caricatura clásica de los años 80. La jugadora o jugador controla a Ollie, una caricatura olvidada: la estrella de un show cancelado que despierta en la sala de los clásicos de un estudio de animación, cerrada desde hace años y ahora vigilada por caricaturas generadas por IA, sonrientes, perfectas e impresas en papel.
 
-La partida recorre 5 sets del estudio. El primero enseña las mecánicas, los tres del medio aparecen en orden aleatorio y el último es el enfrentamiento con El Reemplazo. En cada set Ollie busca una cinta con uno de sus recuerdos y la puerta de salida, sin ser borrada. Se esconde en la oscuridad, evita el ruido y, cuando no hay otra opción, ataca con su pluma de tinta o con su corrector líquido.
+La partida recorre 5 sets del estudio. El primero enseña las mecánicas, los tres siguientes se juegan en orden y el último es el enfrentamiento con El Reemplazo. En cada set Ollie busca una cinta con uno de sus recuerdos y la puerta de salida, sin ser borrada. Se esconde en la oscuridad, evita el ruido y, cuando no hay otra opción, ataca con su pluma de tinta o con su corrector líquido.
 
 ### Descripción detallada
 
-Visto desde el tamaño de Ollie, el estudio es inmenso: cajas de props, cámaras antiguas, mesas de animación y hojas de papel son paredes y escondites. Cada set es una sala de grabación distinta. El set 1 funciona como tutorial; al cruzar su puerta, el juego elige al azar el orden de los sets 2, 3 y 4, así que hay 6 recorridos posibles. El set 5 es el set de ideas potenciales, donde espera El Reemplazo.
+Visto desde el tamaño de Ollie, el estudio es inmenso: cajas de props, cámaras antiguas, mesas de animación y hojas de papel son paredes y escondites. Cada set es una sala de grabación distinta. El set 1 funciona como tutorial; después se juegan los sets 2, 3 y 4, en ese orden. El set 5 es el set de ideas potenciales, donde espera El Reemplazo.
 
-Las caricaturas de IA patrullan, oyen y vigilan. Si ven a Ollie, la persiguen para borrarla con su borrador. Cada golpe le quita uno de sus 3 corazones y la hace sangrar tinta: durante unos 6 segundos deja un rastro de gotas que los enemigos pueden seguir, y esconderse no lo borra. Si pierde los 3 corazones, la borran: game over y vuelta al menú principal. Los sets 2, 3 y 4 tienen un límite de 3 minutos; el set 1 (tutorial) y el set 5 (El Reemplazo) no tienen límite. Las cámaras del estudio barren el espacio y llaman a un enemigo con una alarma. Los reflectores exponen y la oscuridad protege.
+Las caricaturas de IA patrullan, oyen y vigilan. Si ven a Ollie, la persiguen para borrarla con su borrador. Cada golpe le quita uno de sus 3 corazones y la hace sangrar tinta: durante unos 6 segundos deja un rastro de gotas que los enemigos pueden seguir, y esconderse no lo borra. Si pierde los 3 corazones, la borran, pero puede reintentar el set hasta 2 veces; a la tercera es game over y vuelve al menú principal. Los sets 2, 3 y 4 tienen un límite de 3 minutos; el set 1 (tutorial) y el set 5 (El Reemplazo) no tienen límite. Las cámaras del estudio barren el espacio y llaman a un enemigo con una alarma. Los reflectores exponen y la oscuridad protege.
 
 Ollie puede caminar sin hacer ruido, correr (rápido pero ruidoso) o agacharse (lento y casi invisible). Su arma principal es una pluma estilográfica de su tamaño, que lanza gotas de tinta en arco hacia el cursor; con Q la cambia por un corrector líquido para atacar cuerpo a cuerpo. La tinta es escasa y se conserva de un set a otro. Los enemigos son de papel: una gota de tinta los disuelve.
 
@@ -49,7 +49,7 @@ Escapar del estudio sin ser borrada: atravesar los 5 sets, recuperar en cada uno
 
 **Dinámicas:** observar patrullas desde la sombra, distraer con ruido o con un disparo de tinta, elegir entre pasar sin ser vista o atacar, administrar la poca tinta y los 3 corazones, y despistar a los enemigos cuando siguen su rastro de tinta.
 
-**Mecánicas:** movimiento con tres velocidades; detección por visión, oído y rastro; zonas de luz y oscuridad; cámaras con alarma; pluma de tinta con munición limitada; corrector cuerpo a cuerpo; cambio de arma con Q; 3 corazones; rastro de tinta de 6 segundos; una cinta por set; orden aleatorio de los sets 2 a 4; jefe final.
+**Mecánicas:** movimiento con tres velocidades; detección por visión, oído y rastro; zonas de luz y oscuridad; cámaras con alarma; pluma de tinta con munición limitada; corrector cuerpo a cuerpo; cambio de arma con Q; 3 corazones; rastro de tinta de 6 segundos; una cinta por set; cansancio al correr; nota de S a D al terminar cada set; jefe final.
 
 ## Influencias
 
@@ -75,7 +75,7 @@ Obras que inspiran el tono, el estilo y las mecánicas. En el Miro también est�
 
 - El debate entre arte hecho a mano y contenido generado por IA se vuelve regla de juego: Ollie se esconde de enemigos perfectos y genéricos.
 - Sigilo para todo público: no hay sangre; la tinta mancha y disuelve a los enemigos de papel, y Ollie sangra tinta cuando la golpean.
-- Cada partida cambia: los sets 2 a 4 salen en orden aleatorio, y cada cinta cuenta un recuerdo que se entiende solo.
+- Cada set guarda una cinta con un recuerdo que se entiende solo.
 
 ## Público objetivo
 
@@ -98,7 +98,7 @@ Last Frame apunta a jugadores de PC que buscan juegos indie cortos en el navegad
 
 - **Jugar sin instalar y en poco tiempo:** WebGL en itch.io y 5 sets cortos.
 - **Sigilo fácil de leer:** luz y sombra claras, ruido visible y alertas "?" y "!" sobre los enemigos.
-- **Volver a jugar:** los sets 2 a 4 salen en orden aleatorio, con 6 recorridos posibles.
+- **Volver a jugar:** cada set termina con una nota de S a D según qué tan sigilosa fue Ollie, y eso invita a repetirlo para mejorarla.
 - **Una historia con mensaje:** una caricatura olvidada contra su copia hecha por IA.
 
 ### Perfiles de jugador
@@ -110,7 +110,7 @@ Perfiles ficticios para guiar el diseño y las pruebas.
 
 ### Riesgo
 
-Este público rechaza el arte hecho con IA, y el diseño actual de los enemigos se hizo con IA (está declarado). Si no se reemplaza a tiempo, conviene decirlo con transparencia en la página de itch.io: los enemigos son la IA dentro de la historia y el arte final se hace a mano.
+Este público rechaza el arte hecho con IA, y el juego lo usa en El Reemplazo, el splash, el prólogo, las imágenes de los objetos y la interfaz (está declarado en Assets Needed). Conviene decirlo con transparencia en la página de itch.io: El Reemplazo es la IA dentro de la historia, y cada decisión de dirección es del equipo.
 
 **Por confirmar en las pruebas:** la duración de una partida completa. Con un límite de 3 minutos en los sets 2 a 4, puede pasar de los 5 a 10 minutos estimados en Duración de una partida.
 
