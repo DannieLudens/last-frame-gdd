@@ -210,6 +210,12 @@
         `<figure>${figureImage(src, caption)}${caption ? `<figcaption>${marked.parseInline(caption)}</figcaption>` : ''}</figure>`);
       return `<div class="galeria">${items.join('')}</div>`;
     }
+    if (lang === 'vitrina' || lang === 'vitrina-doble') { // full-width or large 2-up showcase without thumbnail cropping
+      const cls = lang === 'vitrina-doble' ? 'vitrina vitrina--doble' : 'vitrina';
+      const items = rows(token.text).map(([src, caption]) =>
+        `<figure>${figureImage(src, caption)}${caption ? `<figcaption>${marked.parseInline(caption)}</figcaption>` : ''}</figure>`);
+      return `<div class="${cls}">${items.join('')}</div>`;
+    }
     if (lang === 'etapas') {
       const steps = rows(token.text).map(([name, detail, flag], i) =>
         `<li class="etapa${flag ? ' etapa--hito' : ''}"><span class="etapa__n">${String(i + 1).padStart(2, '0')}</span>` +

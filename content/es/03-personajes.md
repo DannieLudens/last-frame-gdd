@@ -33,8 +33,11 @@ assets/img/personajes/protagonista-opciones-color.png | Las seis combinaciones d
 - **Comportamiento:** patrullan, investigan ruidos, siguen el rastro de tinta y persiguen con su borrador. Una gota de tinta los elimina. El corrector los borra de un golpe por la espalda, agachada y sin ser vista; si no, necesita dos golpes.
 - **Animaciones:** patrullar, investigar, perseguir, golpear con borrador, mancharse, disolverse.
 
-```galeria
+```vitrina
 assets/img/personajes/enemigos-finales.png | Enemigos finales en el juego (100 Fantasy Characters: #38, #68 y #70)
+```
+
+```galeria
 assets/img/personajes/enemigos-referencia.png | Primera referencia conceptual de los enemigos (IA)
 ```
 
@@ -51,7 +54,7 @@ assets/img/personajes/enemigos-referencia.png | Primera referencia conceptual de
 - **Barra de vida:** arriba de la pantalla, dividida en 3 partes, una por vida.
 - **Final:** sin recuerdos, cae de rodillas. Ollie pulsa E en el proyector 4 y le muestra su último cuadro, el único recuerdo que nunca salió al aire y que por eso no pudo copiar. El Reemplazo cae y se deshace en píxeles y se abre la bóveda.
 
-```galeria
+```vitrina-doble
 assets/img/personajes/reemplazo-final.png | El Reemplazo: diseño y rig final en el juego con su lanza (Oscar)
 assets/img/personajes/reemplazo-referencia-ia.png | Referencia conceptual inicial: Ollie "perfeccionada" por IA
 ```

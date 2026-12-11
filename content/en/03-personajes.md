@@ -33,8 +33,11 @@ assets/img/personajes/protagonista-opciones-color.png | The six sketch and palet
 - **Behavior:** they patrol, investigate noises, follow the ink trail and chase with their eraser. One ink drop takes them out. The correction fluid erases them with one hit from behind, crouched and unseen; otherwise it takes two hits.
 - **Animations:** patrol, investigate, chase, hit with eraser, get stained, dissolve.
 
-```galeria
+```vitrina
 assets/img/personajes/enemigos-finales.png | Final in-game enemies (100 Fantasy Characters: #38, #68 and #70)
+```
+
+```galeria
 assets/img/personajes/enemigos-referencia.png | Initial enemy concept reference (AI)
 ```
 
@@ -51,7 +54,7 @@ assets/img/personajes/enemigos-referencia.png | Initial enemy concept reference 
 - **Health bar:** at the top of the screen, split into 3 parts, one per life.
 - **Ending:** with no memories left, she falls to her knees. Ollie presses E on projector 4 and shows her last frame, the only memory that never aired and that, for that reason, she couldn't copy. The Replacement falls and breaks apart into pixels and the vault opens.
 
-```galeria
+```vitrina-doble
 assets/img/personajes/reemplazo-final.png | The Replacement: final in-game design and rig with her spear (Oscar)
 assets/img/personajes/reemplazo-referencia-ia.png | Initial concept reference: Ollie "perfected" by AI
 ```

@@ -74,10 +74,13 @@ assets/img/ui/splash-final.jpg | Pantalla de splash inicial de Last Frame.
 
 Piezas finales de HUD, botones y pantallas (Laura):
 
-```galeria
-assets/img/ui/hud-piezas-finales.png | Piezas finales del HUD: corazones, ojo de sigilo, tintero, armas, cintas, reloj y barra del jefe
+```vitrina
+assets/img/ui/hud-piezas-finales.png | Piezas finales del HUD: corazones, ojo de sigilo, tintero, armas, cintas, reloj, barra del jefe y paneles de aviso
 assets/img/ui/botones-finales.png | Botones finales de cinta del menú, manchas de tinta, slider y sello de calificación
 assets/img/ui/resultados-panel.jpg | Panel final de resultados con nota, sello y reintentos en el botón
+```
+
+```vitrina-doble
 assets/img/ui/gameover-borrada.jpg | Pantalla de derrota: Ollie borrada
 assets/img/ui/gameover-tiempo.jpg | Pantalla de derrota: se acabó el tiempo
 ```
@@ -92,6 +95,19 @@ assets/img/ui/menu-boceto-a-propuesta.png | Del boceto en papel a la primera pro
 ```
 
 > [!ia] Los assets de la interfaz parten de bocetos del equipo, dibujados a mano alzada. ChatGPT los interpretó según la paleta y el sistema de diseño del equipo, que tomó cada decisión y los implementó en el juego.
+
+## Shaders y VFX
+
+Además del sombreado toon y el contorno de tinta global de Flat Kit (`OUT_LastFrame_Ink`), el juego incorpora shaders y efectos visuales propios compatibles con URP y WebGL:
+
+- **Shaders propios:** `LF_ShallowRiver` (corriente procedural en espacio de mundo para el río poco profundo del Set 5), `LF_Darkness` (oscuridad dinámica del Acto 1 de El Reemplazo con huecos de luz sobre Ollie, el jefe y recolectables cercanos), `LF_FxBeam` (haz translúcido de cámaras) y `LF_FxAdditive` / `LF_FxOutline` (destellos y contornos de ítems).
+- **VFX de combate y sigilo:** gota estirada con estela morada (`InkProjectile`), salpicaduras y manchas temporales en piso y muros (`InkSplashFx`), disolución en tinta morada (`M_InkSoak`) y tiras de cinta correctora al borrar enemigos (`EraseFx`).
+- **Texturas y máscaras blanco y negro:** mapas en escala de grises y canal alfa que alimentan los halos, cookies de luz, grano de papel, estática de TV y máscaras de interfaz.
+
+```vitrina
+assets/img/arte/vfx-texturas-bn.png | Texturas y máscaras blanco y negro que dan vida a los VFX, cookies de luz y shaders
+assets/img/arte/shaders-vfx-ingame.jpg | Shaders y VFX propios en acción dentro del juego (río del Set 5, oscuridad del jefe, borrado y proyectil de tinta)
+```
 
 ## Lista de assets
 
@@ -146,9 +162,8 @@ assets/img/arte/props-camara-cintas.png | Props: cámara de cine y cintas
 - Imagen del banner.
 - Contenido de las memorias de Ollie.
 
-```galeria
+```vitrina
 assets/img/arte/memorias-ollie.jpg | Los cuatro recuerdos de Ollie en formato de cuadro de película
-assets/img/ui/splash-final.jpg | Arte principal / splash de Last Frame
 ```
 
 ### Piezas para la publicación

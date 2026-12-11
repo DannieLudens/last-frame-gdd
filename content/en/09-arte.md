@@ -74,10 +74,13 @@ assets/img/ui/splash-final.jpg | Last Frame splash screen art.
 
 Final HUD, buttons and screens (Laura):
 
-```galeria
-assets/img/ui/hud-piezas-finales.png | Final HUD pieces: hearts, stealth eye, inkwell, weapons, tapes, timer and boss bar
+```vitrina
+assets/img/ui/hud-piezas-finales.png | Final HUD pieces: hearts, stealth eye, inkwell, weapons, tapes, timer, boss bar and notification panels
 assets/img/ui/botones-finales.png | Final ribbon menu buttons, ink blots, slider handle and grade stamp
 assets/img/ui/resultados-panel.jpg | Final results panel with grade stamp and retries inside the button
+```
+
+```vitrina-doble
 assets/img/ui/gameover-borrada.jpg | Defeat screen: Ollie erased
 assets/img/ui/gameover-tiempo.jpg | Defeat screen: time's up
 ```
@@ -92,6 +95,19 @@ assets/img/ui/menu-boceto-a-propuesta.png | From paper sketch to early main menu
 ```
 
 > [!ia] The interface assets start from the team's freehand sketches. ChatGPT interpreted them following the team's palette and design system, and the team made every decision and put them in the game.
+
+## Shaders and VFX
+
+On top of Flat Kit's toon shading and global ink outline (`OUT_LastFrame_Ink`), the game uses custom URP/WebGL-compatible shaders and visual effects:
+
+- **Custom shaders:** `LF_ShallowRiver` (procedural world-space current for the shallow Set 5 river), `LF_Darkness` (Act 1 boss darkness with dynamic light cutouts around Ollie, the boss and nearby pickups), `LF_FxBeam` (translucent security camera beams) and `LF_FxAdditive` / `LF_FxOutline` (item halos and outlines).
+- **Combat and stealth VFX:** stretched ink drop with purple trail (`InkProjectile`), splashes and temporary floor/wall stains (`InkSplashFx`), purple ink melt (`M_InkSoak`) and correction-tape strips when erasing enemies (`EraseFx`).
+- **Black-and-white textures and masks:** grayscale and alpha maps that drive additive halos, light cookies, classic paper grain, TV static and UI masks.
+
+```vitrina
+assets/img/arte/vfx-texturas-bn.png | Black-and-white textures and masks that power the VFX, light cookies and shaders
+assets/img/arte/shaders-vfx-ingame.jpg | Custom shaders and VFX live in-game (Set 5 river, boss darkness, enemy erase and ink projectile)
+```
 
 ## Asset list
 
@@ -146,9 +162,8 @@ assets/img/arte/props-camara-cintas.png | Props: film camera and reels
 - Banner image.
 - Content of Ollie's memories.
 
-```galeria
+```vitrina
 assets/img/arte/memorias-ollie.jpg | Ollie's four film-frame memories
-assets/img/ui/splash-final.jpg | Main key art / Last Frame splash screen
 ```
 
 ### Pieces for the release
