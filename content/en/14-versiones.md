@@ -49,3 +49,4 @@ Record of the main changes to the document.
 - Correction fluid: one hit from behind, crouched and unseen; otherwise two hits (the first one freezes the guard).
 - Enemies: characters 38, 68 and 70 from the 100 Fantasy Characters pack by Blackthornprod.
 - Team roles aligned with the itch.io page.
+- Final Game Connect polish: boss arena inkwells set to 20 s respawn, shallow-current river shader in set 5, NavMesh and Act 2 copy fixes in set 5, and WebGL build set to PC quality with cartoon ink outlines active on itch.io.

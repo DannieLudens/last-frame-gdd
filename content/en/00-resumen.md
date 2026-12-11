@@ -89,7 +89,7 @@ Last Frame is aimed at PC players who look for short indie games in the browser,
 
 ### Segments
 
-- **Primary:** PC players aged 13 to 30 who look for indie games on itch.io. They play in the browser because there is nothing to install: itch.io developers report about 10 times more plays on their browser games than on downloadable ones, especially short games ([itch.io forum](https://itch.io/post/14938889)). That is why the Alpha is WebGL and a run is short.
+- **Primary:** PC players aged 13 to 30 who look for indie games on itch.io. They play in the browser because there is nothing to install: itch.io developers report about 10 times more plays on their browser games than on downloadable ones, especially short games ([itch.io forum](https://itch.io/post/14938889)). That is why the game runs on WebGL and a run is short.
 - **Secondary:** fans of classic cartoons and of the animation studio as a setting. It is a proven audience: Cuphead passed 5 million copies ([GamesRadar, 2019](https://gamesradar.com/cuphead-celebrates-both-its-second-anniversary-and-5-million-copies-sold-with-a-birthday-sale)) and Bendy and the Ink Machine sold an estimated 533,000 to 1.1 million copies on Steam ([Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/games/622650)). Bendy is horror; Last Frame offers that world as all-ages stealth.
 - **Thematic affinity:** players who value handmade art. 85% of players surveyed by Quantic Foundry have a negative attitude toward generative AI in games, and those who value story the most are the most negative ([Quantic Foundry, December 2025](https://quanticfoundry.com/2025/12/18/gen-ai/)). The Soul vs. Algorithm conflict speaks directly to that player.
 - **Tertiary:** casual players aged 10 and up, and families. The rating is E10+ and there is no blood: ink stains and dissolves.
@@ -110,7 +110,7 @@ Fictional profiles to guide design and testing.
 
 ### Risk
 
-This audience rejects AI-made art, and the game uses it for The Replacement, the splash screens, the prologue, the pickup images and the interface (it is declared in Assets Needed). It is better to say so openly on the itch.io page: The Replacement is the AI inside the story, and every art direction decision belongs to the team.
+This audience rejects AI-made art, and the game uses it for The Replacement, the splash screens, the prologue, the pickup images and the interface (it is declared in Assets Needed). It is better to say so openly on the itch.io page: The Replacement was made with AI inside the story, and every art direction decision belongs to the team.
 
 **To confirm in testing:** how long a full run takes. With a 3-minute limit in sets 2 to 4, it may go past the 5 to 10 minutes estimated in Length of a run.
 

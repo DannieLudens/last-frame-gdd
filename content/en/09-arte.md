@@ -98,7 +98,7 @@ How the project's assets are made and named.
   - FNT_ and
   - VFX_.
   - Example: PF_Enemy_Office, TEX_PropBox_01.
-- **Folders:** Assets/_Project/Art, Audio, Prefabs, Scenes and Scripts; personal tests in Assets/_Sandbox/<name>.
+- **Folders:** Assets/LastFrame/Art, Audio, Prefabs, Scenes and Scripts; personal tests in Assets/_Sandbox/<name>.
 - **AI use:** the art of The Replacement, the splash screens, the prologue frames, the images shown when picking up an item and the interface assets start from the team's freehand sketches. ChatGPT interpreted them following the color palette and design system the team defined; the team made every art direction decision and put them in the game. For The Replacement it is on purpose: she is Ollie's soulless copy. The guards are not AI: they come from the 100 Fantasy Characters pack by Blackthornprod. AI is also used as support for code and documentation, and to look for references. Every use of AI is listed in the credits.
 
 ### Characters
@@ -107,7 +107,7 @@ How the project's assets are made and named.
 - Initial design of the AI-made enemies: their look is based on the generic AI-designed characters seen in ads today, and they wear coworker and business clothes as a nod to progress and productivity. It was only a reference: in the game, the enemies are characters 38, 68 and 70 from the 100 Fantasy Characters pack by Blackthornprod.
 - The Replacement (final boss)
 
-A version of Ollie created by AI to take her place in the studio. It keeps her appearance and holds a fountain pen like hers.
+A version of Ollie created by AI to take her place in the studio. She keeps her appearance and wields a spear.
 
 ### Environment
 

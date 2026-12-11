@@ -63,7 +63,7 @@ Ollie camina con WASD sin hacer ruido, corre con Shift (rápido pero ruidoso) y 
 
 #### Implementación
 
-PlayerController con CharacterController y el Input System. Correr emite un evento de ruido de 8 m de radio y las virutas, de 6 m. La detección de ruido usa Senses 3 (configuración a cargo de Sebas, por confirmar) o, si hace falta, un NoiseSystem propio que avisa a los EnemyAI dentro del radio. PlayerMovement lleva la energía para correr (Stamina01): baja en 4 s corriendo y sube en 2,5 s sin correr; al vaciarse, IsTired impide correr hasta llegar al 35 %.
+PlayerController con CharacterController y el Input System. Correr emite un evento de ruido de 8 m de radio y las virutas, de 6 m. La detección de ruido usa Senses 3 (configuración a cargo de Sebas) o, si hace falta, un NoiseSystem propio que avisa a los EnemyAI dentro del radio. PlayerMovement lleva la energía para correr (Stamina01): baja en 4 s corriendo y sube en 2,5 s sin correr; al vaciarse, IsTired impide correr hasta llegar al 35 %.
 
 ### Luz y oscuridad
 
@@ -99,7 +99,7 @@ EnemyAI con NavMeshAgent y una máquina de estados: Patrol, Investigate, Chase y
 
 #### Detalles
 
-Ollie lleva dos armas y cambia entre ellas con Q. Con la pluma equipada, clic izquierdo lanza una gota de tinta en arco hacia donde apunta el mouse: un impacto disuelve al enemigo. La munición es limitada: caben 3 gotas, se conservan de un set a otro y se recargan con tinteros, que son pocos: 8 en los 5 sets, más 3 en la arena de El Reemplazo que reaparecen a los 15 segundos. El disparo hace ruido: el enemigo mira qué fue golpeado y luego investiga de dónde vino. Una gota en una cámara la ciega de 2 a 3 segundos. La gota vuela estirada, con una estela morada; al acertar salpica, y al fallar deja una mancha en el piso o en la pared que dura unos 8 segundos.
+Ollie lleva dos armas y cambia entre ellas con Q. Con la pluma equipada, clic izquierdo lanza una gota de tinta en arco hacia donde apunta el mouse: un impacto disuelve al enemigo. La munición es limitada: caben 3 gotas, se conservan de un set a otro y se recargan con tinteros, que son pocos: 8 en los 5 sets, más 3 en la arena de El Reemplazo que reaparecen a los 20 segundos. El disparo hace ruido: el enemigo mira qué fue golpeado y luego investiga de dónde vino. Una gota en una cámara la ciega de 2 a 3 segundos. La gota vuela estirada, con una estela morada; al acertar salpica, y al fallar deja una mancha en el piso o en la pared que dura unos 8 segundos.
 
 Con el corrector equipado, clic izquierdo da un golpe cuerpo a cuerpo. Por la espalda, agachada y sin ser vista, elimina al enemigo de un golpe. Si el enemigo ya la vio, o si lo ataca de frente o de pie, necesita dos golpes: el primero lo congela un segundo y el segundo lo borra. Los golpes del corrector no hacen ruido. Hay un tiempo de espera entre golpes para que no se abuse del ataque.
 

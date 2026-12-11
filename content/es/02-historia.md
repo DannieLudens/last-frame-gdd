@@ -28,4 +28,4 @@
 ### Set 5: el set de ideas potenciales
 
 - La espera El Reemplazo, una copia perfecta y genérica de ella misma.
-- Si lo vence, recupera la última cinta: el primer cuadro de su nuevo show, dibujado a mano.
+- Si la vence, recupera la última cinta: el primer cuadro de su nuevo show, dibujado a mano.

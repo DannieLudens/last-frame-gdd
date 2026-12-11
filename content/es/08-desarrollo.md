@@ -91,7 +91,7 @@ Cómo se organiza el código. El singleton es un patrón de diseño, no un princ
 
 ## Convenciones del proyecto
 
-- Carpetas bajo `Assets/_Project/` y pruebas personales en `Assets/_Sandbox/<nombre>/`.
+- Carpetas bajo `Assets/LastFrame/` y pruebas personales en `Assets/_Sandbox/<nombre>/`.
 - Nombres con prefijo: `SPR_`, `MAT_`, `PF_`, `SFX_`, `MUS_`, `FNT_`, `VFX_`.
 - Jerarquía de escena igual en todas: `--- Managers ---`, `--- Environment ---`, `--- Gameplay ---`, `--- UI ---`, `--- Lighting ---`, `--- Audio ---`.
 - Comentarios en inglés; valores ajustables expuestos en el Inspector.

@@ -36,7 +36,7 @@ Beta | 5–6 dic | hito
 | 4 · Estudio de sonido | Rojo, crema y cuadros | Vino y rojo intenso | Cajas rompibles y panel de alarma |
 | 5 · Backlot y archivo | Exterior a pleno color con río azul | Noche morada y archivo de madera | Reja, bóveda y sala de cine final |
 
-Cada set, del blockout (28 de noviembre) a la Alpha (3 de diciembre). Arrastra el control para comparar.
+Cada set, del blockout (28 de noviembre) a la versión final (10 de diciembre). Arrastra el control para comparar.
 
 ```antes-despues
 assets/img/progresion/set1-blockout.jpg | assets/img/progresion/set1-alpha.jpg | Set 1 · Oficinas del estudio

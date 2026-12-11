@@ -63,7 +63,7 @@ Ollie walks silently with WASD, runs with Shift (fast but noisy) and crouches by
 
 #### Implementation
 
-PlayerController with CharacterController and the Input System. Running emits a noise event with an 8 m radius, and shavings, 6 m. Noise detection uses Senses 3 (set up by Sebas, to be confirmed) or, if needed, a custom NoiseSystem that alerts the EnemyAI inside the radius. PlayerMovement tracks the energy for running (Stamina01): it drops over 4 s of running and refills in 2.5 s without running; when it runs out, IsTired stops her from running until it reaches 35%.
+PlayerController with CharacterController and the Input System. Running emits a noise event with an 8 m radius, and shavings, 6 m. Noise detection uses Senses 3 (set up by Sebas) or, if needed, a custom NoiseSystem that alerts the EnemyAI inside the radius. PlayerMovement tracks the energy for running (Stamina01): it drops over 4 s of running and refills in 2.5 s without running; when it runs out, IsTired stops her from running until it reaches 35%.
 
 ### Light and darkness
 
@@ -99,7 +99,7 @@ EnemyAI with a NavMeshAgent and a state machine: Patrol, Investigate, Chase and 
 
 #### Details
 
-Ollie carries two weapons and swaps between them with Q. With the pen equipped, left click throws an ink drop in an arc toward the mouse: one hit dissolves the enemy. Ammo is limited: she can hold 3 drops, they carry over from one set to the next and are refilled with inkwells, which are scarce: 8 across the 5 sets, plus 3 in The Replacement's arena that come back after 15 seconds. Shooting makes noise: the enemy looks at what was hit and then investigates where the shot came from. A drop on a camera blinds it for 2 to 3 seconds. The drop flies stretched out, with a purple trail; on a hit it splashes, and on a miss it leaves a stain on the floor or the wall that lasts about 8 seconds.
+Ollie carries two weapons and swaps between them with Q. With the pen equipped, left click throws an ink drop in an arc toward the mouse: one hit dissolves the enemy. Ammo is limited: she can hold 3 drops, they carry over from one set to the next and are refilled with inkwells, which are scarce: 8 across the 5 sets, plus 3 in The Replacement's arena that come back after 20 seconds. Shooting makes noise: the enemy looks at what was hit and then investigates where the shot came from. A drop on a camera blinds it for 2 to 3 seconds. The drop flies stretched out, with a purple trail; on a hit it splashes, and on a miss it leaves a stain on the floor or the wall that lasts about 8 seconds.
 
 With the correction fluid equipped, left click is a melee hit. From behind, crouched and unseen, it takes out the enemy in one hit. If the enemy has already seen her, or if she hits it from the front or standing up, it takes two hits: the first one freezes it for a second and the second one erases it. Correction fluid hits make no noise. There is a cooldown between hits so the attack can't be spammed.
 

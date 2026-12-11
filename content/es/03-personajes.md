@@ -48,7 +48,7 @@ assets/img/personajes/enemigos-referencia.png | Referencia actual de los enemigo
 - **Regla:** la tinta la mancha y la ciega 3 segundos. Ciega, mareada o golpeada por la espalda sin que vea a Ollie, cualquier golpe de tinta o de corrector le quita una vida. Si persigue a Ollie y la tiene de frente, bloquea la tinta, salvo justo después de atacar.
 - **Vida y actos:** 3 vidas, una por cada recuerdo que robó; con cada golpe, un recuerdo sale de ella y vuelve a su proyector. Acto 1, te busca: a oscuras, se porta como un guardia, pero ve más lejos y es más rápida; el primer golpe lo deshace con Ctrl+Z, y después salta cada 6 segundos y lanza la lanza de lejos. Acto 2, se copia: aparecen 4 copias falsas junto a la real; cualquier golpe revienta una falsa, y si no se le pega a la real a tiempo, se vuelve a copiar. Acto 3, se rompe: embiste, y si choca contra una pared queda mareada 3 segundos. Al empezar cada acto, una tarjeta dice qué hacer, y los diálogos esperan a que se pulse una tecla. Los valores se ajustan en las pruebas.
 - **Barra de vida:** arriba de la pantalla, dividida en 3 partes, una por vida.
-- **Final:** sin recuerdos, cae de rodillas. Ollie pulsa E en el proyector 4 y le muestra su último cuadro, el único recuerdo que nunca salió al aire y que por eso no pudo copiar. El Reemplazo cae y se deshace en píxeles, las cámaras se apagan y se abre la bóveda.
+- **Final:** sin recuerdos, cae de rodillas. Ollie pulsa E en el proyector 4 y le muestra su último cuadro, el único recuerdo que nunca salió al aire y que por eso no pudo copiar. El Reemplazo cae y se deshace en píxeles y se abre la bóveda.
 
 ```galeria
 assets/img/personajes/reemplazo-referencia-ia.png | El Reemplazo: Ollie "perfeccionada" por IA

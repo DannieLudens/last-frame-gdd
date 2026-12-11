@@ -89,7 +89,7 @@ Last Frame apunta a jugadores de PC que buscan juegos indie cortos en el navegad
 
 ### Segmentos
 
-- **Primario:** jugadores de PC de 13 a 30 años que buscan juegos indie en itch.io. Juegan en el navegador porque no hay que instalar nada: desarrolladores de itch.io reportan unas 10 veces más partidas en sus juegos de navegador que en los descargables, sobre todo en los cortos ([foro de itch.io](https://itch.io/post/14938889)). Por eso el Alpha es WebGL y la partida es corta.
+- **Primario:** jugadores de PC de 13 a 30 años que buscan juegos indie en itch.io. Juegan en el navegador porque no hay que instalar nada: desarrolladores de itch.io reportan unas 10 veces más partidas en sus juegos de navegador que en los descargables, sobre todo en los cortos ([foro de itch.io](https://itch.io/post/14938889)). Por eso el juego corre en WebGL y la partida es corta.
 - **Secundario:** fans de la caricatura clásica y del estudio de animación como escenario. Es un público probado: Cuphead superó los 5 millones de copias ([GamesRadar, 2019](https://gamesradar.com/cuphead-celebrates-both-its-second-anniversary-and-5-million-copies-sold-with-a-birthday-sale)) y Bendy and the Ink Machine vendió entre 533.000 y 1,1 millones de copias estimadas en Steam ([Steam Page Analyzer, 2026](https://www.steampageanalyzer.com/games/622650)). Bendy es de terror; Last Frame ofrece ese mundo con sigilo para todo público.
 - **Afinidad temática:** jugadores que valoran el arte hecho a mano. El 85 % de los jugadores encuestados por Quantic Foundry tiene una actitud negativa hacia la IA generativa en los juegos, y quienes más valoran la historia son los más negativos ([Quantic Foundry, diciembre de 2025](https://quanticfoundry.com/2025/12/18/gen-ai/)). El conflicto Alma vs. Algoritmo le habla directamente a ese jugador.
 - **Terciario:** jugadores casuales desde los 10 años y familias. La clasificación es E10+ y no hay sangre: la tinta mancha y disuelve.
@@ -110,7 +110,7 @@ Perfiles ficticios para guiar el diseño y las pruebas.
 
 ### Riesgo
 
-Este público rechaza el arte hecho con IA, y el juego lo usa en El Reemplazo, el splash, el prólogo, las imágenes de los objetos y la interfaz (está declarado en Assets Needed). Conviene decirlo con transparencia en la página de itch.io: El Reemplazo es la IA dentro de la historia, y cada decisión de dirección es del equipo.
+Este público rechaza el arte hecho con IA, y el juego lo usa en El Reemplazo, el splash, el prólogo, las imágenes de los objetos y la interfaz (está declarado en Assets Needed). Conviene decirlo con transparencia en la página de itch.io: El Reemplazo fue hecha con IA dentro de la historia, y cada decisión de dirección es del equipo.
 
 **Por confirmar en las pruebas:** la duración de una partida completa. Con un límite de 3 minutos en los sets 2 a 4, puede pasar de los 5 a 10 minutos estimados en Duración de una partida.
 

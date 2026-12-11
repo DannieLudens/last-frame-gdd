@@ -98,7 +98,7 @@ Cómo se producen y se nombran los assets del proyecto.
   - FNT_ y
   - VFX_.
   - Ejemplo: PF_Enemy_Office, TEX_PropBox_01.
-- **Carpetas:** Assets/_Project/Art, Audio, Prefabs, Scenes y Scripts; pruebas personales en Assets/_Sandbox/<nombre>.
+- **Carpetas:** Assets/LastFrame/Art, Audio, Prefabs, Scenes y Scripts; pruebas personales en Assets/_Sandbox/<nombre>.
 - **Uso de IA:** el arte de El Reemplazo, las pantallas de splash, los cuadros del prólogo, las imágenes que se ven al recoger un objeto y los assets de la interfaz parten de bocetos del equipo, dibujados a mano alzada. ChatGPT los interpretó según la paleta de colores y el sistema de diseño que definió el equipo, que tomó cada decisión de dirección y los implementó en el juego. En El Reemplazo es a propósito: es la copia sin alma de Ollie. Los guardias no son de IA: son del paquete 100 Fantasy Characters, de Blackthornprod. La IA también se usa como apoyo en el código y la documentación, y para buscar referencias. Todo uso de IA se anota en los créditos.
 
 ### Personajes
@@ -107,7 +107,7 @@ Cómo se producen y se nombran los assets del proyecto.
 - Diseño inicial de los enemigos hechos por la IA, el concepto gráfico de estos personajes se basa en los personajes genéricos diseñados por la IA que se pueden ver hoy en día en anuncios publicitarios, además tienen vestimenta de coworkers y empresarios porque hacen referencia al progreso y la productividad. Fue solo una referencia: en el juego, los enemigos son los personajes 38, 68 y 70 del paquete 100 Fantasy Characters, de Blackthornprod.
 - El Reemplazo (Jefe final)
 
-Una versión de Ollie creada por IA para ocupar su lugar en el estudio. Conserva su apariencia y empuña una pluma estilográfica como la suya.
+Una versión de Ollie creada por IA para ocupar su lugar en el estudio. Conserva su apariencia y empuña una lanza.
 
 ### Entorno
 

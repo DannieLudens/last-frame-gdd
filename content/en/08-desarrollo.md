@@ -91,7 +91,7 @@ How the code is organized. The singleton is a design pattern, not a principle; b
 
 ## Project conventions
 
-- Folders under `Assets/_Project/` and personal tests in `Assets/_Sandbox/<name>/`.
+- Folders under `Assets/LastFrame/` and personal tests in `Assets/_Sandbox/<name>/`.
 - Prefixed names: `SPR_`, `MAT_`, `PF_`, `SFX_`, `MUS_`, `FNT_`, `VFX_`.
 - The same scene hierarchy in every scene: `--- Managers ---`, `--- Environment ---`, `--- Gameplay ---`, `--- UI ---`, `--- Lighting ---`, `--- Audio ---`.
 - Comments in English; tunable values exposed in the Inspector.

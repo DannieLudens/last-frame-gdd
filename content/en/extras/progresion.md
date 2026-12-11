@@ -36,7 +36,7 @@ Beta | Dec 5–6 | hito
 | 4 · Sound studio | Red, cream and checkers | Wine and deep red | Breakable boxes and alarm panel |
 | 5 · Backlot and archive | Full-color exterior with a blue river | Purple night and wooden archive | Gate, vault and final cinema room |
 
-Each set, from the blockout (November 28) to the Alpha (December 3). Drag the handle to compare.
+Each set, from the blockout (November 28) to the final version (December 10). Drag the handle to compare.
 
 ```antes-despues
 assets/img/progresion/set1-blockout.jpg | assets/img/progresion/set1-alpha.jpg | Set 1 · Studio offices

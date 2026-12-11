@@ -28,4 +28,4 @@
 ### Set 5: the set of potential ideas
 
 - The Replacement waits for her, a perfect and generic copy of herself.
-- If she defeats it, she recovers the last tape: the first frame of her new show, drawn by hand.
+- If she defeats her, she recovers the last tape: the first frame of her new show, drawn by hand.

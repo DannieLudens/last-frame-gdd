@@ -49,3 +49,4 @@ Registro de los cambios principales del documento.
 - Corrector: elimina de un golpe por la espalda, agachada y sin ser vista; si no, necesita dos golpes (el primero congela al guardia).
 - Enemigos: personajes 38, 68 y 70 del paquete 100 Fantasy Characters, de Blackthornprod.
 - Roles del equipo alineados con la página de itch.io.
+- Pulido final para Game Connect: tinteros de la arena del jefe a 20 s, shader de corriente poco profunda en el río del set 5, arreglos de NavMesh y copias en el set 5, y build WebGL en calidad PC con contornos de tinta activos en itch.io.
