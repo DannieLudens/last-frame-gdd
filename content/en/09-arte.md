@@ -68,13 +68,27 @@ The main menu is presented as a stage with curtains and an oval frame lit by lig
 The HUD gathers its elements in a shared dark container, built around the frame of the hearts (health), the eye (stealth), the tape counter (collectibles), the inkwell (available ink) and the pen with its **Q** key.
 
 ```marquesina
-assets/img/ui/menu-principal-exploracion.jpg | Main menu exploration.
+assets/img/ui/menu-principal-final.jpg | Final in-game main menu (curtains, spotlight on Ollie and ribbon buttons).
+assets/img/ui/splash-final.jpg | Last Frame splash screen art.
 ```
 
+Final HUD, buttons and screens (Laura):
+
 ```galeria
-assets/img/ui/hud-propuesta.jpg | HUD proposal (Laura): hearts, stealth eye, tapes, inkwell and pen with Q
-assets/img/ui/botones-mancha.png | Ink-blot buttons: normal and highlighted
-assets/img/ui/menu-boceto-a-propuesta.png | From the paper sketch to the main menu proposal
+assets/img/ui/hud-piezas-finales.png | Final HUD pieces: hearts, stealth eye, inkwell, weapons, tapes, timer and boss bar
+assets/img/ui/botones-finales.png | Final ribbon menu buttons, ink blots, slider handle and grade stamp
+assets/img/ui/resultados-panel.jpg | Final results panel with grade stamp and retries inside the button
+assets/img/ui/gameover-borrada.jpg | Defeat screen: Ollie erased
+assets/img/ui/gameover-tiempo.jpg | Defeat screen: time's up
+```
+
+Early interface exploration:
+
+```galeria
+assets/img/ui/menu-principal-exploracion.jpg | Early main menu exploration
+assets/img/ui/hud-propuesta.jpg | Initial HUD proposal (Laura)
+assets/img/ui/botones-mancha.png | Early ink-blot button studies
+assets/img/ui/menu-boceto-a-propuesta.png | From paper sketch to early main menu proposal
 ```
 
 > [!ia] The interface assets start from the team's freehand sketches. ChatGPT interpreted them following the team's palette and design system, and the team made every decision and put them in the game.
@@ -131,6 +145,11 @@ assets/img/arte/props-camara-cintas.png | Props: film camera and reels
 - Main cover image.
 - Banner image.
 - Content of Ollie's memories.
+
+```galeria
+assets/img/arte/memorias-ollie.jpg | Ollie's four film-frame memories
+assets/img/ui/splash-final.jpg | Main key art / Last Frame splash screen
+```
 
 ### Pieces for the release
 

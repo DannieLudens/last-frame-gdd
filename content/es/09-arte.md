@@ -68,13 +68,27 @@ El menú principal se presenta como un escenario con cortinas y un marco ovalado
 El HUD reúne sus elementos en un contenedor oscuro compartido, tomando como base el marco de los corazones (vida), el ojo (sigilo), el contador de cintas (objetos coleccionables), el tintero (tinta disponible) y la pluma con su tecla **Q**.
 
 ```marquesina
-assets/img/ui/menu-principal-exploracion.jpg | Exploración del menú principal.
+assets/img/ui/menu-principal-final.jpg | Menú principal final en el juego (cortinas, foco sobre Ollie y botones de cinta).
+assets/img/ui/splash-final.jpg | Pantalla de splash inicial de Last Frame.
 ```
 
+Piezas finales de HUD, botones y pantallas (Laura):
+
 ```galeria
-assets/img/ui/hud-propuesta.jpg | Propuesta del HUD (Laura): corazones, ojo de sigilo, cintas, tintero y pluma con Q
-assets/img/ui/botones-mancha.png | Botones de mancha: normal y resaltado
-assets/img/ui/menu-boceto-a-propuesta.png | Del boceto en papel a la propuesta del menú principal
+assets/img/ui/hud-piezas-finales.png | Piezas finales del HUD: corazones, ojo de sigilo, tintero, armas, cintas, reloj y barra del jefe
+assets/img/ui/botones-finales.png | Botones finales de cinta del menú, manchas de tinta, slider y sello de calificación
+assets/img/ui/resultados-panel.jpg | Panel final de resultados con nota, sello y reintentos en el botón
+assets/img/ui/gameover-borrada.jpg | Pantalla de derrota: Ollie borrada
+assets/img/ui/gameover-tiempo.jpg | Pantalla de derrota: se acabó el tiempo
+```
+
+Exploración inicial de la interfaz:
+
+```galeria
+assets/img/ui/menu-principal-exploracion.jpg | Exploración inicial del menú principal
+assets/img/ui/hud-propuesta.jpg | Propuesta inicial del HUD (Laura)
+assets/img/ui/botones-mancha.png | Primeras pruebas de botones de mancha
+assets/img/ui/menu-boceto-a-propuesta.png | Del boceto en papel a la primera propuesta del menú
 ```
 
 > [!ia] Los assets de la interfaz parten de bocetos del equipo, dibujados a mano alzada. ChatGPT los interpretó según la paleta y el sistema de diseño del equipo, que tomó cada decisión y los implementó en el juego.
@@ -131,6 +145,11 @@ assets/img/arte/props-camara-cintas.png | Props: cámara de cine y cintas
 - Imagen principal del cover.
 - Imagen del banner.
 - Contenido de las memorias de Ollie.
+
+```galeria
+assets/img/arte/memorias-ollie.jpg | Los cuatro recuerdos de Ollie en formato de cuadro de película
+assets/img/ui/splash-final.jpg | Arte principal / splash de Last Frame
+```
 
 ### Piezas para la publicación
 

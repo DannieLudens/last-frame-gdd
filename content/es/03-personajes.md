@@ -34,7 +34,8 @@ assets/img/personajes/protagonista-opciones-color.png | Las seis combinaciones d
 - **Animaciones:** patrullar, investigar, perseguir, golpear con borrador, mancharse, disolverse.
 
 ```galeria
-assets/img/personajes/enemigos-referencia.png | Referencia actual de los enemigos
+assets/img/personajes/enemigos-finales.png | Enemigos finales en el juego (100 Fantasy Characters: #38, #68 y #70)
+assets/img/personajes/enemigos-referencia.png | Primera referencia conceptual de los enemigos (IA)
 ```
 
 > [!ia] Esta primera referencia de los enemigos se hizo con IA (ChatGPT). En el juego, los guardias son del paquete 100 Fantasy Characters, de Blackthornprod.
@@ -51,7 +52,8 @@ assets/img/personajes/enemigos-referencia.png | Referencia actual de los enemigo
 - **Final:** sin recuerdos, cae de rodillas. Ollie pulsa E en el proyector 4 y le muestra su último cuadro, el único recuerdo que nunca salió al aire y que por eso no pudo copiar. El Reemplazo cae y se deshace en píxeles y se abre la bóveda.
 
 ```galeria
-assets/img/personajes/reemplazo-referencia-ia.png | El Reemplazo: Ollie "perfeccionada" por IA
+assets/img/personajes/reemplazo-final.png | El Reemplazo: diseño y rig final en el juego con su lanza (Oscar)
+assets/img/personajes/reemplazo-referencia-ia.png | Referencia conceptual inicial: Ollie "perfeccionada" por IA
 ```
 
 > [!ia] Esta imagen se generó con IA a partir del diseño de Ollie. Sirve como referencia de El Reemplazo justamente por eso: es la versión perfecta y sin alma. Diseño y animación finales: Oscar.
