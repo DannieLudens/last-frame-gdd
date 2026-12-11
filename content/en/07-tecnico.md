@@ -6,12 +6,14 @@ Screen flow: main menu; game (sets 1 to 5, in order); pause with access to optio
 
 ```mermaid
 flowchart TD
-  A[Main menu] -->|Play| B[Prologue: the last frame]
+  Z[Splash] --> A[Main menu]
+  A -->|Play| B[Prologue: the last frame]
   A --> O[Options]
   A --> C[Credits]
   B --> J[Game: current set]
   J -->|P or Esc| P[Pause]
   P -->|Resume| J
+  P -->|Options| O
   P -->|Quit| A
   J -->|Picks up the tape| R[Memory]
   R --> J
@@ -26,7 +28,7 @@ flowchart TD
 
 ### Title screen
 
-The classics room in the background with the game logo, framed by a ring of light bulbs. Buttons: Play, Options, Credits and Quit, shaped like ink blots (Play in mustard).
+Stage framed by theater curtains, a warm spotlight on Ollie holding her pen, and the Last Frame logo. Parchment-ribbon buttons: Play, Options and Credits (plus Quit on desktop).
 
 ### In game
 

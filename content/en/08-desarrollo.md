@@ -39,41 +39,59 @@ Main classes, from base to derived. Values are starting points that will be tune
 - **SceneLoader:** entering and leaving each set, and going back to the main menu after a game over.
 - **UIManager and AudioManager:** listen to the GameManager's events.
 
-### GameManager class diagram
+### Game architecture diagram
 
 ```mermaid
 classDiagram
   direction LR
-  class GameManager {
-    <<singleton>>
-    +GameState currentState
-    +int currentSet
-    +List~int~ setOrder
-    +int tapesFound
-    +int ink
-    +float setTimeLeft
+  class SetFlow {
+    +int CurrentSetIndex
+    +int TapesCollected
     +StartRun()
     +LoadNextSet()
-    +GameOver()
-    +ShowResults()
-    +ChangeState(GameState)
-    +TogglePause()
+    +RetryCurrentSet()
   }
-  PlayerHealth ..> GameManager : OnHeartsChanged
-  MemoryTape ..> GameManager : OnTapeFound
-  MemoryTape ..> SetDoor : unlocks
-  SetDoor ..> GameManager : LoadNextSet()
-  SecurityCamera ..> GameManager : OnAlarm
-  GameManager ..> EnemyAI : sends to investigate
-  PlayerHealth --> InkTrail : starts when hit
-  EnemyAI ..> InkTrail : follows the trail
+  class GameOverSequence {
+    +int Detections
+    +int EnemiesErased
+    +int HeartsLost
+    +TriggerGameOver()
+    +ShowSetResults()
+  }
+  class SetResults {
+    +ComputeGrade()
+  }
+  class EnemyAI {
+    +State currentState
+    +TakeDamage()
+    +Dissolve()
+  }
+  class BossReplacement {
+    +TakeDamage()
+  }
+  class BossInkFight {
+    +int Lives
+    +string ActName
+  }
+  EnemyAI <|-- BossReplacement
+  BossReplacement --> BossInkFight : runs the 3 acts
+  BossGate ..> FloorButton : 5 buttons open gate
+  PlayerHealth --> InkTrail : bleeds ink 6 s
+  PlayerHealth ..> GameOverSequence : on 0 hearts
+  PlayerHealth ..> HUDController : OnHeartsChanged
+  MemoryTape ..> SetDoor : unlocks exit
+  SetDoor ..> GameOverSequence : opens results
+  GameOverSequence ..> SetResults : computes S-D grade
+  GameOverSequence ..> ResultsUI : shows panel
+  ResultsUI ..> SetFlow : Continue or Retry
+  CameraAlarm ..> EnemyAI : alerts guard
   WeaponSwitcher --> InkPen
   WeaponSwitcher --> CorrectorMelee
-  GameManager ..> UIManager : events
-  GameManager ..> AudioManager : events
+  SetTimer ..> GameOverSequence : time up
+  GameOverSequence ..> GameAudio : SFX and music
 ```
 
-The GameManager is the only singleton. The other classes notify it through events and it changes the game state.
+The main systems communicate through events (hearts, ink, tapes, alarms and results) so the UI, audio and set rules stay decoupled.
 
 ## Applied principles and patterns
 

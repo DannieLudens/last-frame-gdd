@@ -6,12 +6,14 @@ Flujo de pantallas: menú principal; juego (sets 1 a 5, en orden); pausa con acc
 
 ```mermaid
 flowchart TD
-  A[Menú principal] -->|Jugar| B[Prólogo: el último cuadro]
+  Z[Splash] --> A[Menú principal]
+  A -->|Jugar| B[Prólogo: el último cuadro]
   A --> O[Opciones]
   A --> C[Créditos]
   B --> J[Juego: set actual]
   J -->|P o Esc| P[Pausa]
   P -->|Reanudar| J
+  P -->|Opciones| O
   P -->|Salir| A
   J -->|Recoge la cinta| R[Recuerdo]
   R --> J
@@ -26,7 +28,7 @@ flowchart TD
 
 ### Pantalla de título
 
-Fondo de la sala de los clásicos con el logo del juego, enmarcado por un aro de bombillos. Botones: Jugar, Opciones, Créditos y Salir, como manchas de tinta (Jugar en mostaza).
+Escenario con telón de teatro, foco cálido sobre Ollie con su pluma y el logo de Last Frame. Botones con forma de cinta de pergamino: Jugar, Opciones y Créditos (más Salir en escritorio).
 
 ### En juego
 
